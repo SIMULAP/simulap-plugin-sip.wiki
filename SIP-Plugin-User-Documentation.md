@@ -93,4 +93,4 @@ See [SIMULAP and related products Wiki documents](Home).
 See [Official JMeter documentation](http://jmeter.apache.org/usermanual/).
 
 ***
-[NEXT CHAPTER](SIP--User--Documentation--Chapter--1)
+[NEXT CHAPTER](Chapter-1-Introduction)
