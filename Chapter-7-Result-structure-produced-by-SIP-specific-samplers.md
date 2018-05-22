@@ -38,13 +38,13 @@ message field, as shown in the following example:
 
 > Call-ID: mylovelycallidvalue5
 
-> From: "TheBguy" <sip:BGuy@simulapvm.gre.hp.com>;tag=9876
+> From: "TheBguy" <sip:BGuy@simulapvm.gre.com>;tag=9876
 
-> To: "TheAguy" <sip:AGuy@simulapvm.gre.hp.com>;tag=1234
+> To: "TheAguy" <sip:AGuy@simulapvm.gre.com>;tag=1234
 
 > Content-Type: application/sdp
 
-> Contact: "The A guy" <sip:AGuy@simulapvm.gre.hp.com:6677>
+> Contact: "The A guy" <sip:AGuy@simulapvm.gre.com:6677>
 
 It is the response message of a sampler that is configured to send a 200 OK message. For samplers that are configured to check the reception of a message, the Success string is added to indicate that the messages was received.
 – If the sampler fails, the Failure string appears in the Response message field followed by the reason for the error, as shown in the following example:

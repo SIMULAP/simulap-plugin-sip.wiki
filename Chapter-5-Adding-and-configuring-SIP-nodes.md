@@ -12,13 +12,13 @@ Timers, for example, Constant Timer, are native JMeter elements that are used to
 
 ## Adding SIP nodes to the Test Plan
 **Procedure**
-1. Start HPE SIMULAP in GUI mode.
+1. Start SIMULAP in GUI mode.
 2. Right-click Test Plan and select Add → Config Element → SIP node.
     You can emulate several network elements by adding several SIP nodes to the Test Plan.
 ### Related tasks
-Starting HPE SIMULAP on page 12
+Starting SIMULAP on page 12
 
-You can start HPE SIMULAP in GUI or in command line mode.
+You can start SIMULAP in GUI or in command line mode.
 ## Configuring SIP nodes
 **Procedure**
 1. Add a label and a name for the SIP node.

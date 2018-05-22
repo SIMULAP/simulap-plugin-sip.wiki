@@ -14,7 +14,7 @@ A Sampler that sends SIP messages through a SIP node and checks whether a specif
   * Check that a request was received
   * Send a response
 
-The following additional elements are available in the HPE SIMULAP GUI when the HPE SIMULAP SIP Plugin is installed:
+The following additional elements are available in the SIMULAP GUI when the SIMULAP SIP Plugin is installed:
 ### Thread Communicator 
 A Config Element that synchronizes the program of several Thread Groups by creating the connection between the Thread Groups of a Test Plan.
 ### Thread Communicator Client
@@ -90,7 +90,7 @@ http://jmeter.apache.org/usermanual/component_reference.html#Response_Assertion
 Logic Controllers, for example, Transaction Controller, Simple Controller, and Once Only Controller are native JMeter
 elements to group samplers within a Thread Group.
 
-It is recommended to use Logic Controllers with HPE SIMULAP for two reasons:
+It is recommended to use Logic Controllers with SIMULAP for two reasons:
 * The Test Plan tree structure can provide a clear overview of the test cases and other test elements that are included in the Test Plan. Use the Name and Comments fields of the Logic Controllers to define the purpose of each sampler group.
 * It is easy to save and reuse a group of samplers.
   * To reuse a group of samplers in another Test Plan, right-click a Logic Controller in the Test Plan tree structure, and select Save Selection As....

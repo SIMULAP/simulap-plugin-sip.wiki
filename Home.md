@@ -15,7 +15,7 @@ Release 1.0, January 2018
   * [Document history](#document-history)
   * [Where to get more information](#where-to-get-more-information)
   * [Conventions](#conventions)
-  * [Starting HPE SIMULAP](#starting-hpe-simulap)
+  * [Starting SIMULAP](#starting-simulap)
 * [Chapter 1: Introduction](Chapter-1-Introduction)
   * [SIP overview](Chapter-1-Introduction#sip-overview)
   * [Supported SIP methods](Chapter-1-Introduction#supported-sip-methods)
@@ -57,7 +57,7 @@ Release 1.0, January 2018
 # Preface
 
 ## About this guide
-This guide provides information about the operation of the __HPE SIMULAP SIP Plugin__.
+This guide provides information about the operation of the __SIMULAP SIP Plugin__.
 
 ## Audience
 This guide is intended for testers and test scenario developers.  
@@ -72,17 +72,11 @@ The reader is assumed to be familiar with the following topics and tools:
 
 | Product version | Published |
 |---|---|
-| HPE SIMULAP 1.0 | February 2018 |
+| SIMULAP 1.0 | February 2018 |
 
 ## Where to get more information
-See [HPE SIMULAP and related products Wiki documents](Home).  
+See [SIMULAP and related products Wiki documents](Home).  
 See [Official JMeter documentation](http://jmeter.apache.org/usermanual/).
-
-## Conventions
-See [SIMULAP documentation conventions](https://github.hpe.com/SIMULAP/simulap-core-documentation/wiki/Conventions#simulap-documentation-conventions).
-
-## Starting HPE SIMULAP
-See [Starting HPE SIMULAP](https://github.hpe.com/SIMULAP/simulap-core-documentation/wiki/Starting--HPE--SIMULAP).
 
 ***
 [NEXT CHAPTER](SIP--User--Documentation--Chapter--1)

@@ -10,24 +10,24 @@ To add a SIP command sampler, right-click a Thread Group and select Add → Samp
 Depending on the fact whether a command is sent or received by the SIP node, SIPCommandSampler behavior is different:
 * For a command to be sent, each GUI defined header is added in the SIP message and sent along with the GUI defined
 body part.
-* For a command to be received, the HPE SIMULAP SIP Plugin checks that this command is received. Besides, for the SIP body part and for each SIP message header filled in the GUI, a comparison is done to check if what is received in the message is the same as what is filled in the GUI.
+* For a command to be received, the SIMULAP SIP Plugin checks that this command is received. Besides, for the SIP body part and for each SIP message header filled in the GUI, a comparison is done to check if what is received in the message is the same as what is filled in the GUI.
 
 ## Related concepts
 Samplers, Listeners, and Assertions on page 14
 
-SIPCommandSampler and Thread Communicator Client are samplers that can be added to Thread Groups in HPE SIMULAP. Sampler results can be displayed through JMeter native elements, for example, through Listener elements.
+SIPCommandSampler and Thread Communicator Client are samplers that can be added to Thread Groups in SIMULAP. Sampler results can be displayed through JMeter native elements, for example, through Listener elements.
 
 Timers on page 15
 
 Timers, for example, Constant Timer, are native JMeter elements that are used to delay the time when a specific sampler is processed. Timers are processed before the sampler they are added to.
 
-Dialog management and transaction identification in HPE SIMULAP on page 19
+Dialog management and transaction identification in SIMULAP on page 19
 
-HPE SIMULAP allows you to handle dialog IDs and transaction IDs locally in a logical manner. Logical IDs are mapped to the real IDs that are created by the stack.
+SIMULAP allows you to handle dialog IDs and transaction IDs locally in a logical manner. Logical IDs are mapped to the real IDs that are created by the stack.
 
 ## Sending a request
 ### Before you begin
-Start HPE SIMULAP in GUI mode, then add and configure a SIP node element in your Test Plan.
+Start SIMULAP in GUI mode, then add and configure a SIP node element in your Test Plan.
 
 ### Procedure
 1. Add a SIPCommandSampler element to a Thread Group in your Test Plan.
@@ -86,12 +86,12 @@ Adding and configuring SIP nodes on page 23
 
 Add the SIP node element to your Test Plan as you add other Config Elements in JMeter. Define the SIP Node name, SIP Node context parameters, and SIP Stack endpoint parameters.
 ### Related tasks
-Starting HPE SIMULAP on page 12
-You can start HPE SIMULAP in GUI or in command line mode.
+Starting SIMULAP on page 12
+You can start SIMULAP in GUI or in command line mode.
 
 ## Checking the reception of a specific response
 ### Before you begin
-Start HPE SIMULAP in GUI mode, then add and configure a SIP node element in your Test Plan.
+Start SIMULAP in GUI mode, then add and configure a SIP node element in your Test Plan.
 
 ### Procedure
 1. Add a SIPCommandSampler element to a Thread Group in your Test Plan.
@@ -144,13 +144,13 @@ Adding and configuring SIP nodes on page 23
 Add the SIP node element to your Test Plan as you add other Config Elements in JMeter. Define the SIP Node name, SIP Node context parameters, and SIP Stack endpoint parameters.
 
 ### Related tasks
-Starting HPE SIMULAP on page 12
+Starting SIMULAP on page 12
 
-You can start HPE SIMULAP in GUI or in command line mode.
+You can start SIMULAP in GUI or in command line mode.
 
 ## Checking the reception of a specific request
 ## Before you begin
-Start HPE SIMULAP in GUI mode, then add and configure a SIP node element in your Test Plan.
+Start SIMULAP in GUI mode, then add and configure a SIP node element in your Test Plan.
 
 ## Procedure
 1. Add a SIPCommandSampler element to a Thread Group in your Test Plan.
@@ -202,13 +202,13 @@ Adding and configuring SIP nodes on page 23
 Add the SIP node element to your Test Plan as you add other Config Elements in JMeter. Define the SIP Node name, SIP Node context parameters, and SIP Stack endpoint parameters.
 
 ### Related tasks
-Starting HPE SIMULAP on page 12
+Starting SIMULAP on page 12
 
-You can start HPE SIMULAP in GUI or in command line mode.
+You can start SIMULAP in GUI or in command line mode.
 
 ## Sending a response to a request
 ### Before you begin
-Start HPE SIMULAP in GUI mode, then add and configure a SIP node element in your Test Plan.
+Start SIMULAP in GUI mode, then add and configure a SIP node element in your Test Plan.
 
 **NOTE**: You can send an answer only if you received a request before.
 ### Procedure
@@ -250,9 +250,9 @@ Adding and configuring SIP nodes on page 23
 Add the SIP node element to your Test Plan as you add other Config Elements in JMeter. Define the SIP Node name, SIP Node context parameters, and SIP Stack endpoint parameters.
 
 ### Related tasks
-Starting HPE SIMULAP on page 12
+Starting SIMULAP on page 12
 
-You can start HPE SIMULAP in GUI or in command line mode.
+You can start SIMULAP in GUI or in command line mode.
 
 
 [PREVIOUS CHAPTER](Chapter-5-Adding-and-configuring-SIP-nodes) | [TOC](SIP-Plugin-User-Documentation#Contents) | [NEXT CHAPTER](Chapter-7-Result-structure-produced-by-SIP-specific-samplers)

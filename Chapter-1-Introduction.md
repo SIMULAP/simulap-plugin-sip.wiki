@@ -4,7 +4,7 @@
 # Chapter 1 Introduction
 
 ## SIP overview
-The Session Initiation Protocol (SIP) is a text-based application-layer communications protocol for signaling and controlling multimedia communication sessions. The HPE SIMULAP SIP Plugin and a corresponding SIP stack allow you to manage all signalling-related elements of a SIP message exchange.
+The Session Initiation Protocol (SIP) is a text-based application-layer communications protocol for signaling and controlling multimedia communication sessions. The SIMULAP SIP Plugin and a corresponding SIP stack allow you to manage all signalling-related elements of a SIP message exchange.
 
 The key SIP concepts can be summarized as follows:
 
@@ -52,7 +52,7 @@ The following figure shows a normal SIP call flow and the role of some other pro
 
 
 ## Supported SIP methods
-HPE SIMULAP SIP Plugin supports the following standard SIP methods:
+ SIMULAP SIP Plugin supports the following standard SIP methods:
 * ACK
 * BYE
 * CANCEL
@@ -68,16 +68,16 @@ HPE SIMULAP SIP Plugin supports the following standard SIP methods:
 * UPDATE
 * PUBLISH
 
-Even though SIP is a flexible protocol that allows extending the standard list of methods, HPE SIMULAP SIP Plugin does not
+Even though SIP is a flexible protocol that allows extending the standard list of methods,  SIMULAP SIP Plugin does not
 support this feature in the current release.
 ## Constraints at SIP stack and SIP application level
-The HPE SIMULAP SIP Plugin is closely linked to the SIP stack. Messages sent through an HPE SIMULAP scenario must be aligned with the SIP protocol. Call flow and routing headers must be configured according to SIP RFCs.
+The SIMULAP SIP Plugin is closely linked to the SIP stack. Messages sent through an SIMULAP scenario must be aligned with the SIP protocol. Call flow and routing headers must be configured according to SIP RFCs.
 
 RFC 3261 defines dialog, transaction, and the routing management of SIP messages at the stack level. If you develop a scenario that does not comply to these specifications, the call flow cannot be successfully simulated, because the SIP stack does not allow the sending of non-compliant messages through the network. For example, the final response to an INVITE request cannot be sent if the SIP server does not use the default 5060 local port, and the destination port for the ACK is not specified in the Contact header of the final response message.
 
 However, if an error is caused by a SIP header that is related to the application part, for example, the Call-Info header, the SIP stack allows the sending of the message, and the error is managed by the remote application and by the scenario itself. Media session information in the message body can also cause a similar error. The stack allows the sending of the message, but if no media format is supported by the server, it can refuse the call on its own.
 
-As for request and response message headers, the same constraints apply to the HPE SIMULAP scenarios that apply to the
+As for request and response message headers, the same constraints apply to the SIMULAP scenarios that apply to the
 SIP stack API:
 * The Request-URI, From, and To headers are mandatory to fill when sending a SIP method related to a new dialog (that is,
 when sending INVITE, REGISTER, NOTIFY, SUBSCRIBE, REFER, or PUBLISH requests).

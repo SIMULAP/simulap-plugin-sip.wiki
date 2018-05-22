@@ -15,7 +15,7 @@ Release 1.0, January 2018
   * [Document history](#document-history)
   * [Where to get more information](#where-to-get-more-information)
   * [Conventions](#conventions)
-  * [Starting HPE SIMULAP](#starting-hpe-simulap)
+  * [Starting SIMULAP](#starting-simulap)
 * [Chapter 1: Introduction](Chapter-1-Introduction)
   * [SIP overview](SIP--User--Documentation--Chapter--1#sip-overview)
   * [Supported SIP methods](SIP--User--Documentation--Chapter--1#sip-methods)
@@ -57,7 +57,7 @@ Release 1.0, January 2018
   * [Configuring a Thread Communicator Client to send information](SIP--User--Documentation--Chapter--9)
   * [Configuring a Thread Communicator Client to receive information](SIP--User--Documentation--Chapter--9)
 * [Chapter 10: Logs and traces](SIP--User--Documentation--Chapter--10)
-  * [Changing the log level for HPE SIMULAP](SIP--User--Documentation--Chapter--10)
+  * [Changing the log level for SIMULAP](SIP--User--Documentation--Chapter--10)
   * [Defining the location for the log file in command line mode](SIP--User--Documentation--Chapter--10)
   * [Accessing log files from preceding test runs](SIP--User--Documentation--Chapter--10)
 * [Appendix A: simulap_run command options](SIP--User--Documentation--Appendix--A)
@@ -71,7 +71,7 @@ Release 1.0, January 2018
 # Preface
 
 ## About this guide
-This guide provides information about the operation of the __HPE SIMULAP SIP Plugin__.
+This guide provides information about the operation of the __SIMULAP SIP Plugin__.
 
 ## Audience
 This guide is intended for testers and test scenario developers.  
@@ -86,17 +86,11 @@ The reader is assumed to be familiar with the following topics and tools:
 
 | Product version | Published |
 |---|---|
-| HPE SIMULAP 1.0 | February 2018 |
+| SIMULAP 1.0 | February 2018 |
 
 ## Where to get more information
-See [HPE SIMULAP and related products Wiki documents](Home).  
+See [SIMULAP and related products Wiki documents](Home).  
 See [Official JMeter documentation](http://jmeter.apache.org/usermanual/).
-
-## Conventions
-See [SIMULAP documentation conventions](https://github.hpe.com/SIMULAP/simulap-core-documentation/wiki/Conventions#simulap-documentation-conventions).
-
-## Starting HPE SIMULAP
-See [Starting HPE SIMULAP](https://github.hpe.com/SIMULAP/simulap-core-documentation/wiki/Starting--HPE--SIMULAP).
 
 ***
 [NEXT CHAPTER](SIP--User--Documentation--Chapter--1)
