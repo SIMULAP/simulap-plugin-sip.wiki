@@ -7,7 +7,7 @@ Reference Guide
 [TOC][T] | [NEXT CHAPTER][N]
 ***
 
-Revision 1.1, May 2019
+`Revision 1.1, May 2019`
 
 # Preface
 
