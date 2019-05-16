@@ -1,4 +1,4 @@
-[PREVIOUS CHAPTER](Chapter-5-Adding-and-configuring-SIP-nodes) | [TOC](Home#Contents) | [NEXT CHAPTER](Chapter-7-Result-structure-produced-by-SIP-specific-samplers)
+[PREVIOUS CHAPTER][P] | [TOC][T] | [NEXT CHAPTER][N]
 ***
 
 # Adding and configuring SIP samplers
@@ -273,5 +273,9 @@ Starting SIMULAP on page 12
 
 You can start SIMULAP in GUI or in command line mode.
 
-**
-[PREVIOUS CHAPTER](Chapter-5-Adding-and-configuring-SIP-nodes) | [TOC](Home#Contents) | [NEXT CHAPTER](Chapter-7-Result-structure-produced-by-SIP-specific-samplers)
+***
+[PREVIOUS CHAPTER][P] | [TOC][T] | [NEXT CHAPTER][N]
+
+[P]: <Chapter-5-Adding-and-configuring-SIP-nodes> (Return to previous chapter)
+[T]: <Home#contents> (See the table of content)
+[N]: <Chapter-7-Result-structure-produced-by-SIP-specific-samplers> (Go to the next chapter)

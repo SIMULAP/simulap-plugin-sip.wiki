@@ -1,4 +1,4 @@
-[PREVIOUS CHAPTER](Chapter-3-Interaction-between-SIP-nodes\,-samplers\,-and-peer-nodes) | [TOC](Home#Contents) | [NEXT CHAPTER](Chapter-5-Adding-and-configuring-SIP-nodes)
+[PREVIOUS CHAPTER][P] | [TOC][T] | [NEXT CHAPTER][N]
 ***
 
 # Dialog management and transaction identification
@@ -23,9 +23,9 @@ A _SIP node_ configuration element is responsible for creating and configuring t
 The __SIP__ messages of concurrent dialogs are differentiated by their dialog IDs. Each __SIP__ message is associated with a _dialog ID_ to indicate which __SIP__ dialog they belong to.
 
 At __SIP__ stack level, the dialog is identified at each _User Agent_ (_UA_) with a _dialog ID_, which consists of the following values:
-* _Call-ID_ header value
+* `Call-ID` header value
 * _Local_ tag of the `From` header
-* _Remote _tag of the `To` header
+* _Remote_ tag of the `To` header
 
 The _dialog ID_ at each _UA_ involved in the dialog is not the same. Specifically, the local tag at one _UA_ is identical to the remote tag at the peer _UA_. The tags are opaque tokens that facilitate the generation of unique dialog IDs.
 
@@ -53,6 +53,7 @@ At application level, local transaction IDs are used and these IDs are mapped to
 * trans3
 * trans4
 * trans5
+
 These transaction IDs are created and used only locally to identify a request and the corresponding responses sent or received within a _SIP dialog_, and can be reused in a parallel dialog.
 
 Transaction IDs can be reused within the same dialog as well. As soon as the message exchange identified with a _transaction ID_ is complete in the context of a _dialog ID_, the same _transaction ID_ can be reused for another exchange within the same dialog.
@@ -64,7 +65,7 @@ Transaction IDs can be reused within the same dialog as well. As soon as the mes
 ### Intertwined dialogs
 Intertwined dialogs with several dialog IDs can be used in functional testing, for example, if the emulated user agent initiates a dialog while, at the same time, another dialog is expected to be initiated remotely. In this case, separate logical dialog IDs (`Dial1` and `Dial2`) are used for identifying the messages of the locally initiated dialog and the remotely initiated dialog.
 
-Figure 3: Dialog ID and transaction ID management for intertwined dialogs on page 21 shows an example call flow where two logical dialog IDs are used to differentiate between two intertwined dialogs. The same logical transaction ID (trans1) is used for all transactions, because each transaction is closed before the next transaction is started.
+Dialog ID and transaction ID management for intertwined dialogs illustrated in [Figure 3](#figure-3-dialog-id-and-transaction-id-management-for-intertwined-dialogs) shows an example call flow where two logical dialog IDs are used to differentiate between two intertwined dialogs. The same logical transaction ID (`trans1`) is used for all transactions, because each transaction is closed before the next transaction is started.
 
 > __NOTE__: In a non-intertwined scenario, where the first dialog is closed before the next dialog is started, the Dial1 logical dialog ID can be reused in the second dialog.
 
@@ -72,11 +73,15 @@ Figure 3: Dialog ID and transaction ID management for intertwined dialogs on pag
 ###### Figure 3: Dialog ID and transaction ID management for intertwined dialogs
 
 ### Early media call flow with intertwined transactions
-An example for intertwined transactions within a dialog is the early media call flow illustrated in Figure 4: _dialog ID_ and _transaction ID_ management for an early media call flow on page 22.  
+An example for intertwined transactions within a dialog is the early media call flow illustrated in [Figure 4](#figure-4-dialog-id-and-transaction-id-management-for-an-early-media-call-flow).  
 User agent A is emulated with __Apache JMeter__ and two logical transaction IDs are used to differentiate between the `200 OK` response to the `PRACK` request and the `200 OK` response that closes the INVITE transaction. trans1, which is the logical _transaction ID_ for the __SIP__ messages within the `INVITE` transaction, is reused after the `INVITE` transaction is closed.
 
 ![Figure 4: Dialog ID and transaction ID management for an early media call flow](images/DialogsTransactionsEarlyMedia.png "Figure 4: Dialog ID and transaction ID management for an early media call flow")
 ###### Figure 4: Dialog ID and transaction ID management for an early media call flow
 
 ***
-[PREVIOUS CHAPTER](Chapter-3-Interaction-between-SIP-nodes\,-samplers\,-and-peer-nodes) | [TOC](Home#Contents) | [NEXT CHAPTER](Chapter-5-Adding-and-configuring-SIP-nodes)
+[PREVIOUS CHAPTER][P] | [TOC][T] | [NEXT CHAPTER][N]
+
+[P]: <Chapter-3-Interaction-between-SIP-nodes\,-samplers\,-and-peer-nodes> (Return to previous chapter)
+[T]: <Home#contents> (See the table of content)
+[N]: <Chapter-5-Adding-and-configuring-SIP-nodes> (Go to the next chapter)

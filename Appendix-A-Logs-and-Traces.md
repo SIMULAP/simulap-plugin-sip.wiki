@@ -16,4 +16,4 @@ Into the system.properties file, add:
 [PREVIOUS CHAPTER][P] | [TOC][T]
 
 [P]: <Chapter-7-Result-structure-produced-by-SIP-specific-samplers> (Return to previous chapter)
-[T]: <Home#contents> (See the Table of Content)
+[T]: <Home#contents> (See the table of content)

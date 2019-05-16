@@ -1,4 +1,4 @@
-[PREVIOUS CHAPTER](Chapter-1-Introduction) | [TOC](Home#Contents) | [NEXT CHAPTER](Chapter-3-Interaction-between-SIP-nodes\,-samplers\,-and-peer-nodes)
+[PREVIOUS CHAPTER][P] | [TOC][T] | [NEXT CHAPTER][N]
 ***
 
 # SIP JMeter elements
@@ -99,4 +99,8 @@ Add _SIPCommandSampler_ elements to your _Test Plan_ as you add other sampler el
 http://jmeter.apache.org/usermanual/component_reference.html#timers
 
 ***
-[PREVIOUS CHAPTER](Chapter-1-Introduction) | [TOC](Home#Contents) | [NEXT CHAPTER](Chapter-3-Interaction-between-SIP-nodes\,-samplers\,-and-peer-nodes)
+[PREVIOUS CHAPTER][P] | [TOC][T] | [NEXT CHAPTER][N]
+
+[P]: <Chapter-1-Introduction> (Return to previous chapter)
+[T]: <Home#contents> (See the table of content)
+[N]: <Chapter-3-Interaction-between-SIP-nodes\,-samplers\,-and-peer-nodes> (Go to the next chapter)

@@ -1,4 +1,4 @@
-[PREVIOUS CHAPTER](Chapter-6-Adding-and-configuring-SIP-samplers) | [TOC](Home#Contents) | [NEXT CHAPTER](Appendix-A-Logs-and-Traces)
+[PREVIOUS CHAPTER][P] | [TOC][T] | [NEXT CHAPTER][N]
 ***
 
 # Result structure produced by SIP specific samplers
@@ -85,4 +85,8 @@ The result of the scenario execution will be included in this file.
 The result tree structure is displayed in the GUI.
 
 ***
-[PREVIOUS CHAPTER](Chapter-6-Adding-and-configuring-SIP-samplers) | [TOC](Home#Contents) | [NEXT CHAPTER](Appendix-A-Logs-and-Traces)
+[PREVIOUS CHAPTER][P] | [TOC][T] | [NEXT CHAPTER][N]
+
+[P]: <Chapter-6-Adding-and-configuring-SIP-samplers> (Return to previous chapter)
+[T]: <Home#contents> (See the table of content)
+[N]: <Appendix-A-Logs-and-Traces> (Go to the next chapter)

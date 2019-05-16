@@ -1,4 +1,4 @@
-[PREVIOUS CHAPTER](Chapter-2-SIP-JMeter-elements) | [TOC](home#Contents) | [NEXT CHAPTER](Chapter-4-Dialog-management-and-transaction-identification)
+[PREVIOUS CHAPTER][P] | [TOC][T] | [NEXT CHAPTER][N]
 ***
 
 # Interaction between SIP nodes, samplers, and peer nodes
@@ -44,4 +44,8 @@ Do not use this traffic type if complex answers are expected by the remote syste
 In asynchronous mode, the traffic rate is completely independent from the answer time.
 
 ***
-[PREVIOUS CHAPTER](Chapter-2-SIP-JMeter-elements) | [TOC](Home#Contents) | [NEXT CHAPTER](Chapter-4-Dialog-management-and-transaction-identification)
+[PREVIOUS CHAPTER][P] | [TOC][T] | [NEXT CHAPTER][N]
+
+[P]: <Chapter-2-SIP-JMeter-elements> (Return to previous chapter)
+[T]: <Home#contents> (See the table of content)
+[N]: <Chapter-4-Dialog-management-and-transaction-identification> (Go to the next chapter)

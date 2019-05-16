@@ -1,9 +1,13 @@
-SIP Plugin User Documentation
+
+SIP Plug-in User Documentation
 =
 Reference Guide
 ===
 
-Release 1.1, May 2019
+[TOC][T]
+***
+
+Revision 1.1, May 2019
 
 # Preface
 
@@ -20,10 +24,10 @@ The reader is assumed to be familiar with the following topics and tools:
 
 ###### Table 1: Document history
 
-| Product version | Published |
+| Revision | Published |
 |---|---|
-| SIMULAP 1.0 | February 2018 |
-| SIMULAP 1.1 | May 2019 |
+| 1.0 | February 2018 |
+| 1.1 | May 2019 |
 
 ## Where to get more information
 See [Official JMeter documentation](http://jmeter.apache.org/usermanual/).
@@ -97,7 +101,7 @@ The documents use the following style conventions for related information at the
   * [Checking sampler result structure in GUI mode](Chapter-7-Result-structure-produced-by-SIP-specific-samplers#checking-sampler-result-structure-in-gui-mode)
   * [Checking the result structure in command line mode](Chapter-7-Result-structure-produced-by-SIP-specific-samplers#checking-the-result-structure-in-command-line-mode)
   * [Opening result XML files in GUI mode](Chapter-7-Result-structure-produced-by-SIP-specific-samplers#opening-result-xml-files-in-gui-mode)
-* [Appendix A: Logs and Traces](Appendix-A-Log-and-Traces)
+* [Appendix A: Logs and Traces](Appendix-A-Logs-and-Traces)
 
 # List of tables
 
@@ -106,4 +110,7 @@ The documents use the following style conventions for related information at the
 # List of figures
 
 ***
-[NEXT CHAPTER](Chapter-1-Introduction)
+[TOC][T] | [NEXT CHAPTER][N]
+
+[N]: <Chapter-1-Introduction>(Go to the next chapter)
+[T]: <Home#contents> (See the table of content)
