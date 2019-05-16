@@ -109,10 +109,10 @@ The documents use the following style conventions for related information at the
 
 # List of figures
 
-* [Figure 1: Normal SIP call flow](https://github.com/SIMULAP/simulap-plugin-sip/wiki/Chapter-1-Introduction#figure-1-normal-sip-call-flow)
-* [Figure 2: Handling of SIP messages in functional mode](https://github.com/SIMULAP/simulap-plugin-sip/wiki/Chapter-3-Interaction-between-SIP-nodes,-samplers,-and-peer-nodes#figure-2-handling-of-sip-messages-in-functional-mode)
-* [Figure 3: Dialog ID and transaction ID management for intertwined dialogs](https://github.com/SIMULAP/simulap-plugin-sip/wiki/Chapter-4-Dialog-management-and-transaction-identification#figure-3-dialog-id-and-transaction-id-management-for-intertwined-dialogs)
-* [Figure 4: Dialog ID and transaction ID management for an early media call flow](https://github.com/SIMULAP/simulap-plugin-sip/wiki/Chapter-4-Dialog-management-and-transaction-identification#figure-4-dialog-id-and-transaction-id-management-for-an-early-media-call-flow)
+* [Figure 1: Normal SIP call flow](Chapter-1-Introduction#figure-1-normal-sip-call-flow)
+* [Figure 2: Handling of SIP messages in functional mode](Chapter-3-Interaction-between-SIP-nodes,-samplers,-and-peer-nodes#figure-2-handling-of-sip-messages-in-functional-mode)
+* [Figure 3: Dialog ID and transaction ID management for intertwined dialogs](Chapter-4-Dialog-management-and-transaction-identification#figure-3-dialog-id-and-transaction-id-management-for-intertwined-dialogs)
+* [Figure 4: Dialog ID and transaction ID management for an early media call flow](Chapter-4-Dialog-management-and-transaction-identification#figure-4-dialog-id-and-transaction-id-management-for-an-early-media-call-flow)
 
 ***
 [TOC][T] | [NEXT CHAPTER][N]
