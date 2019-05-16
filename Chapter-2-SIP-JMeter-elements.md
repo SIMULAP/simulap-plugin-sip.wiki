@@ -1,124 +1,102 @@
-[PREVIOUS CHAPTER](Chapter-1-Introduction) | [TOC](SIP-Plugin-User-Documentation#Contents) | [NEXT CHAPTER](Chapter-3-Interaction-between-SIP-nodes,-samplers,-and-peer-nodes)
+[PREVIOUS CHAPTER](Chapter-1-Introduction) | [TOC](Home#Contents) | [NEXT CHAPTER](Chapter-3-Interaction-between-SIP-nodes\,-samplers\,-and-peer-nodes)
 ***
 
-# Chapter 2 SIP JMeter elements
+# SIP JMeter elements
 
-The following SIP specific elements are available in the GUI when the SIP Plugin is installed:
+The following __SIP__ specific elements are available in the GUI when the __SIP__ plugin is installed:
 
 ### SIP node 
 A Config Element that creates and configures the connection to the SIP network.
+
 ### SIPCommandSampler 
 A Sampler that sends SIP messages through a SIP node and checks whether a specific SIP message was received by a SIP node. The following SIP message-related actions are possible:
-  * Send a request
-  * Check that a response was received
-  * Check that a request was received
-  * Send a response
-
-The following additional elements are available in the SIMULAP GUI when the SIMULAP SIP Plugin is installed:
-### Thread Communicator 
-A Config Element that synchronizes the program of several Thread Groups by creating the connection between the Thread Groups of a Test Plan.
-### Thread Communicator Client
-A Sampler that sends information to other Thread Communicator Client elements of other Thread Groups through Thread Communicator configuration elements.
-### parallel key generator 
-A Pre Processor that generates new variable values for each loop, that is, each thread of a thread group can generate its own properties when the thread is started.
+* Send a request
+* Check that a response was received
+* Check that a request was received
+* Send a response
 
 ## Config Elements
-SIP node and Thread Communicator are Config Elements that can be added to a Test Plan.
+__SIP node__ is a _Config Element_ that can be added to a Test Plan.
 
-Config Element is a JMeter configuration element that is started at the beginning of test execution. Configuration elements store the context that is valid throughout the test execution and this context is shared by all the other JMeter elements.
+_Config Element_ is a __Apache JMeter__ configuration element that is started at the beginning of test execution. Configuration elements store the context that is valid throughout the test execution and this context is shared by all the other __Apache JMeter__ elements.
 
 ### Related concepts
 Adding and configuring SIP nodes on page 23
 
-Add the SIP node element to your Test Plan as you add other Config Elements in JMeter. Define the SIP Node name, SIP Node context parameters, and SIP Stack endpoint parameters.
-### Related tasks
-Creating the communication framework between Thread Groups on page 41
+Add the _SIP node_ element to your Test Plan as you add other _Config Elements_ in __Apache JMeter__. Define the _SIP Node name_, _SIP Node context_ parameters, and _SIP Stack endpoint_ parameters.
 
-Use the Thread Communicator Config Element to create the communication framework between the parallel Thread Groups of a Test Plan.
 ### Related information
 http://jmeter.apache.org/usermanual/component_reference.html#config_elements
 
 ## Thread Groups
-Thread Group is a JMeter element that can be used to start several test threads with a loop count of one or more for each
-thread.
+_Thread Group_ is a __Apache JMeter__ element that can be used to start several test threads with a loop count of one or more for each thread.
 
 Threads perform actions in parallel, completely independently from each other. The only relationship between the threads within a Thread Group is that a common program is defined for them, but potentially with different parameters.
 
-In your Test Plan, you can create multiple Thread Groups that are executed in parallel or in sequence. The Thread Communicator Config Element and the Thread Communicator Client sampler element can be used to:
-* Synchronize the program of different Thread Groups
-* Send variable values generated in one Thread Group to another Thread Group
-### Related concepts
-Thread Group synchronization on page 39
-
-Thread Group synchronization means synchronizing the programs of different Thread Groups that are executed in parallel. This is possible by using the Thread Communicator and Thread Communicator Client elements to exchange information on the variable values generated in one thread of a Thread Group to the corresponding threads of other Thread Groups.
 ### Related information
 http://jmeter.apache.org/usermanual/component_reference.html#Thread_Group
-## Pre Processors
-parallel key generator is a Pre Processor element that can be added to a Thread Group to manage variables.
 
-Pre Processors can be used for variable management because they can be configured to automatically modify sampler
-parameters.
-### Related tasks
-Configuring the parallel key generator on page 35
-
-The variable values generated by the parallel key generator element are called keys. As the Test Plan is executed, keys are distributed among the parallel threads of a Thread Group.
-### Related information
-http://jmeter.apache.org/usermanual/component_reference.html#preprocessors
 ## Samplers, Listeners, and Assertions
-SIPCommandSampler and Thread Communicator Client are samplers that can be added to Thread Groups. Sampler results can be displayed through JMeter native elements, for example, through Listener elements.
+__SIPCommandSampler__ is a sampler that can be added to Thread Groups.  Sampler results can be displayed through __Apache JMeter__ native elements, for example, through _Listener_ elements.
 
-A thread contains samplers that are executed in sequence. Samplers must be added to the Thread Groups of a Test Plan to have actions that have a result. The scenario continues to run until there is an action to do. This is determined by  hread Group settings and by sampler settings.
+A thread contains samplers that are executed in sequence. Samplers must be added to the Thread Groups of a Test Plan to have actions that have a result. The scenario continues to run until there is an action to do. This is determined by _Thread Group_ settings and by sampler settings.
 
 Each sampler returns a result structure that can be used in two ways:
-* It can be analysed and displayed through a JMeter native Listener element, for example, the View Results Tree element.
-* It can be used to extract information after the sampler is executed if a JMeter native Post Processor element or a JMeter native Assertion element is added to the sampler. For example, if a Response Assertion element is added by rightclicking the sampler and selecting Add → Assertions → Response Assertion.
+* It can be analyzed and displayed through a __Apache JMeter__ native _Listener element_, for example, the _View Results Tree_ element.
+* It can be used to extract information after the sampler is executed if a __Apache JMeter__ native Post Processor element or a __Apache JMeter__ native Assertion element is added to the sampler. For example, if a _Response Assertion_ element is added by right-clicking the sampler and selecting _Add_ → _Assertions_ → _Response Assertion_.
 
-If the result structure returned by a sampler is related to the sending or reception of a SIP request or response, the SIP message content is included as a string in the response message.
+If the result structure returned by a sampler is related to the sending or reception of a __SIP__ request or response, the __SIP__ message content is included as a string in the response message.
+
 ### Related concepts
 Adding and configuring SIP samplers on page 25
 
-Add SIPCommandSampler elements to your Test Plan as you add other sampler elements in JMeter. After defining the sampler name, SIP node name, and command direction, specify a request method or response code and the SIP message parameters that you want to send or check (depending on command direction).
+Add __SIPCommandSampler__ elements to your Test Plan as you add other sampler elements in __Apache JMeter__. After defining the sampler name, _SIP node_ name, and command direction, specify a request method or response code and the SIP message parameters that you want to send or check (depending on command direction).
 
 Result structure produced by SIP specific samplers on page 32
 
-You can check the XML result structure of SIP specific samplers both in GUI and command line mode. You can change the format to CSV but note that the CSV output cannot be opened in GUI mode.
+You can check the XML result structure of __SIP__ specific samplers both in GUI and command line mode. You can change the format to CSV but note that the CSV output cannot be opened in GUI mode.
+
 ### Related information
-http://jmeter.apache.org/usermanual/component_reference.html#samplers
-http://jmeter.apache.org/usermanual/component_reference.html#View_Results_Tree
-http://jmeter.apache.org/usermanual/component_reference.html#Response_Assertion
+* http://jmeter.apache.org/usermanual/component_reference.html#samplers
+* http://jmeter.apache.org/usermanual/component_reference.html#View_Results_Tree
+* http://jmeter.apache.org/usermanual/component_reference.html#Response_Assertion
+
 ## Logic Controllers
-Logic Controllers, for example, Transaction Controller, Simple Controller, and Once Only Controller are native JMeter
-elements to group samplers within a Thread Group.
+_Logic Controllers_, for example, _Transaction Controller_, _Simple Controller_, and _Once Only Controller_ are native __Apache JMeter_ elements to group samplers within a _Thread Group_.
 
-It is recommended to use Logic Controllers with SIMULAP for two reasons:
-* The Test Plan tree structure can provide a clear overview of the test cases and other test elements that are included in the Test Plan. Use the Name and Comments fields of the Logic Controllers to define the purpose of each sampler group.
+It is recommended to use _Logic Controllers_ with __Apache JMeter__ for two reasons:
+* The _Test Plan_ tree structure can provide a clear overview of the test cases and other test elements that are included in the Test Plan. Use the `Name` and `Comments` fields of the _Logic Controllers_ to define the purpose of each sampler group.
 * It is easy to save and reuse a group of samplers.
-  * To reuse a group of samplers in another Test Plan, right-click a Logic Controller in the Test Plan tree structure, and select Save Selection As....
-  * To reuse a group of samplers within the same Test Plan, select a Logic Controller in the Test Plan tree structure, press CTRL-C to copy, then press CTRL-V to paste it somewhere else in the tree structure.
+  * To reuse a group of samplers in another _Test Plan_, right-click a _Logic Controller_ in the Test Plan tree structure, and select Save Selection As....
+  * To reuse a group of samplers within the same _Test Plan_, select a _Logic Controller_ in the Test Plan tree structure, press `CTRL-C` to copy, then press `CTRL-V` to paste it somewhere else in the tree structure.
 
-If you define a Loop Count of 2 or more in a Thread Group, but you want to execute some samplers only once per thread, use a Once Only Controller instead of a Simple Controller.
+If you define a _Loop Count_ of `2` or more in a _Thread Group_, but you want to execute some samplers only once per thread, use a _Once Only Controller_ instead of a _Simple Controller_.
+
 ### Related information
-http://jmeter.apache.org/usermanual/component_reference.html#Transaction_Controller
-http://jmeter.apache.org/usermanual/component_reference.html#Simple_Controller
-http://jmeter.apache.org/usermanual/component_reference.html#Once_Only_Controller
-## Timers
-Timers, for example, Constant Timer, are native JMeter elements that are used to delay the time when a specific sampler is processed. Timers are processed before the sampler they are added to.
+* http://jmeter.apache.org/usermanual/component_reference.html#Transaction_Controller
+* http://jmeter.apache.org/usermanual/component_reference.html#Simple_Controller
+* http://jmeter.apache.org/usermanual/component_reference.html#Once_Only_Controller
 
-To simulate both the caller and the callee to test a third system, you can use Constant Timer elements to synchronize the two scenarios. However, it is important to consider the retransmission mechanism defined in the SIP protocol when configuring the timers. If you add timers to samplers that send 100 or 180 SIP response messages at the callee side, it is recommended to specify a small value for the timeout, for example, a thread delay of 100 milliseconds, so that the test scenario is completed fast enough (without generating retransmission of the INVITE message on the other side).
+## Timers
+_Timers_, for example, _Constant Timer_, are native __Apache JMeter__ elements that are used to delay the time when a specific sampler is processed. _Timers_ are processed before the sampler they are added to.
+
+To simulate both the caller and the callee to test a third system, you can use _Constant Timer_ elements to synchronize the two scenarios. However, it is important to consider the retransmission mechanism defined in the __SIP__ protocol when configuring the timers. If you add timers to samplers that send `100` or `180` __SIP__ response messages at the callee side, it is recommended to specify a small value for the timeout, for example, a thread delay of `100` milliseconds, so that the test scenario is completed fast enough (without generating retransmission of the `INVITE` message on the other side).
 
 The following specific parameters are also related to the timing of scenarios:
-* SIP message reception timeout configured at SIP node level
-* reception timeout configured at SIPCommandSampler level
+* __SIP__ message reception timeout configured at __SIP__ node level
+* reception timeout configured at _SIPCommandSampler_ level
+
 ### Related concepts
 Adding and configuring SIP nodes on page 23
 
-Add the SIP node element to your Test Plan as you add other Config Elements in JMeter. Define the SIP Node name, SIP Node context parameters, and SIP Stack endpoint parameters.
+Add the _SIP node_ element to your Test Plan as you add other _Config Elements_ in __Apache JMeter__. Define the _SIP Node name_, _SIP Node context_ parameters, and _SIP Stack endpoint_ parameters.
 
 Adding and configuring SIP samplers on page 25
 
-Add SIPCommandSampler elements to your Test Plan as you add other sampler elements in JMeter. After defining the sampler name, SIP node name, and command direction, specify a request method or response code and the SIP message parameters that you want to send or check (depending on command direction).
+Add _SIPCommandSampler_ elements to your _Test Plan_ as you add other sampler elements in __Apache JMeter__. After defining the sampler name, _SIP node_ name, and command direction, specify a request method or response code and the __SIP__ message parameters that you want to send or check (depending on command direction).
+
 ### Related information
 http://jmeter.apache.org/usermanual/component_reference.html#timers
 
-
-[PREVIOUS CHAPTER](Chapter-1-Introduction) | [TOC](SIP-Plugin-User-Documentation#Contents) | [NEXT CHAPTER](Chapter-3-Interaction-between-SIP-nodes,-samplers,-and-peer-nodes)
+***
+[PREVIOUS CHAPTER](Chapter-1-Introduction) | [TOC](Home#Contents) | [NEXT CHAPTER](Chapter-3-Interaction-between-SIP-nodes\,-samplers\,-and-peer-nodes)
