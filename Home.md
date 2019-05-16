@@ -112,5 +112,5 @@ The documents use the following style conventions for related information at the
 ***
 [TOC][T] | [NEXT CHAPTER][N]
 
-[N]: <Chapter-1-Introduction>(Go to the next chapter)
+[N]: <Chapter-1-Introduction> (Go to the next chapter)
 [T]: <#contents> (See the table of content)
