@@ -3,41 +3,41 @@
 
 # Adding and configuring SIP nodes
 
-Add the _SIP node_ element to your _Test Plan_ as you add other _Config Elements_ in JMeter. Define the _SIP Node_ name, _SIP Node_ context parameters, and _SIP Stack_ endpoint parameters.
+Add the [SIP node element][SSNE] to your [Test Plan][AJTP] as you add other [Config Elements][AJCE] in JMeter. Define the _SIP Node name_, _SIP Node context_ parameters, and _SIP Stack endpoint_ parameters.
 
 ## Adding SIP nodes to the Test Plan
 
 ###### Procedure
-1. Start __apache JMeter__ in GUI mode.
-2. Right-click _Test Plan_ and select _Add_ → _Config Element_ → _SIP node_.  
-You can emulate several network elements by adding several __SIP nodes_ to the _Test Plan_.
+1. Start [Apache JMeter][AJ] in GUI mode.
+2. Right-click [Test Plan][AJTP] and select __Add__ → __Config Element__ → __SIP node__.  
+You can emulate several network elements by adding several [SIP nodes][SSNE] to the [Test Plan][AJTP].
 
 ## Configuring SIP nodes
 
 ###### Procedure
 1. Add a label and a name for the SIP node.
-  * Name  
+  *_ Name_  
 Add the label that appears in the Test Plan tree structure. This field is not mandatory but it is recommended to fill it.
-  * Comment  
-Add a short description of the _SIP node_. This field is not mandatory.
-  * Node name  
-Add the SIP node name that must be referenced in other elements of the Test Plan. This string must be unique among all configuration elements in the Test Plan.
-2. Configure the global SIP node context parameters in the Stack parameters box.
-  * traffic type
-    * Select the `FUNCTIONAL` option to use the SIP node in functional mode.
-    * Select the `PERFORMANCE` option to use the SIP node in performance mode.
+  * _Comment_  
+Add a short description of the [SIP nodes][SSNE]. This field is not mandatory.
+  * _Node name_  
+Add the _SIP node name_ that must be referenced in other elements of the [Test Plan][AJTP]. This string must be unique among all configuration elements in the [Test Plan][AJTP].
+2. Configure the global [SIP nodes][SSNE] context parameters in the Stack parameters box.
+  * _traffic type_
+    * Select the `FUNCTIONAL` option to use the [SIP nodes][SSNE] in functional mode.
+    * Select the `PERFORMANCE` option to use the [SIP nodes][SSNE] in performance mode.
 
-> __NOTE__: For more details on traffic type, see SIP node traffic types on page 17.
+> __NOTE__: For more details on traffic type, see [SIP node traffic types](Chapter-3-Interaction-between-SIP-nodes,-samplers,-and-peer-nodes#sip-node-traffic-types) page.
 
-* Automatic answer delay (only used in _Performance_ mode)  
+* _Automatic answer delay_ (only used in _Performance_ mode)  
 Delay in milliseconds when an incoming request is automatically answered. This property is used only in performance mode.
-* SIP message reception timeout  
+* _SIP message reception timeout_  
 Specify the __SIP__ message reception timeout in milliseconds. The default value is `5000` milliseconds. If a sampler that is configured to check the reception of a specific request or response cannot find the message immediately in the reception queue, it waits until this timeout period before reporting that the message was not received.
 
 > __NOTE__: The default value of 5000 milliseconds is used by the node even if the SIP message reception timeout field is empty.
 
-* Session max life time  
-Add the maximum lifetime for SIP messages in milliseconds. The default value is 30000 milliseconds. You can use a variable here, for example, $(session-life-time).
+* _Session max life time_  
+Add the maximum lifetime for SIP messages in milliseconds. The default value is `30000` milliseconds. You can use a variable here, for example, `<$(session-life-time)>`.
 
 > __IMPORTANT__: This field is very important to avoid local dialog leakage in case of a remote application issue.
 
@@ -65,3 +65,9 @@ Depending on the service you want to test, you can sort the incoming calls based
 [P]: <Chapter-4-Dialog-management-and-transaction-identification> (Return to previous chapter)
 [T]: <Home#contents> (See the table of content)
 [N]: <Chapter-6-Adding-and-configuring-SIP-samplers> (Go to the next chapter)
+
+[AJ]: <http://jmeter.apache.org/> "Apache JMeter"
+[AJCE]: <http://jmeter.apache.org/usermanual/component_reference.html#config_elements> "Apache JMeter Configuration Elements"
+[AJTP]: <http://jmeter.apache.org/usermanual/component_reference.html#Test_Plan> "Apache JMeter Test Plan"
+
+[SSNE]: <Chapter-5-Adding-and-configuring-SIP-nodes> "HPE SIMULAP SIP Node"

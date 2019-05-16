@@ -4,7 +4,7 @@
 # Introduction
 
 ## SIP overview
-The Session Initiation Protocol (__SIP__) is a text-based application-layer communications protocol for signaling and controlling multimedia communication sessions. The __SIMULAP SIP Plugin__ and a corresponding __SIP__ stack allow you to manage all signaling-related elements of a __SIP__ message exchange.
+The _Session Initiation Protocol_ (__SIP__) is a text-based application-layer communications protocol for signaling and controlling multimedia communication sessions. The __HPE SIMULAP SIP Plugin__ and a corresponding __SIP__ stack allow you to manage all signaling-related elements of a __SIP__ message exchange.
 
 The key __SIP__ concepts can be summarized as follows:
 
@@ -57,7 +57,7 @@ The following figure shows a normal __SIP__ call flow and the role of some other
 ###### Figure 1: Normal SIP call flow
 
 ## Supported SIP methods
-__SIMULAP SIP Plugin__ supports the following standard __SIP__ methods:
+__HPE SIMULAP SIP Plugin__ supports the following standard __SIP__ methods:
 * `ACK`
 * `BYE`
 * `CANCEL`
@@ -73,16 +73,16 @@ __SIMULAP SIP Plugin__ supports the following standard __SIP__ methods:
 * `UPDATE`
 * `PUBLISH`
 
-Even though __SIP__ is a flexible protocol that allows extending the standard list of methods, __SIMULAP SIP Plugin__ does not support this feature in the current release.
+Even though __SIP__ is a flexible protocol that allows extending the standard list of methods, __HPE SIMULAP SIP Plugin__ does not support this feature in the current release.
 
 ## Constraints at SIP stack and SIP application level
-The __SIMULAP SIP Plugin__ is closely linked to the SIP stack. Messages sent through an __Apache JMeter__ scenario must be aligned with the __SIP__ protocol.  Call flow and routing headers must be configured according to __SIP__ RFCs.
+The __HPE SIMULAP SIP Plugin__ is closely linked to the SIP stack. Messages sent through an [Apache JMeter][AJ] scenario must be aligned with the __SIP__ protocol.  Call flow and routing headers must be configured according to __SIP__ RFCs.
 
-__RFC 3261__ defines dialog, transaction, and the routing management of __SIP__ messages at the stack level. If you develop a scenario that does not comply to these specifications, the call flow cannot be successfully simulated, because the __SIP__ stack does not allow the sending of non-compliant messages through the network. For example, the final response to an `INVITE` request cannot be sent if the __SIP__ server does not use the default `5060` local port, and the destination port for the `ACK` is not specified in the Contact header of the final response message.
+[RFC 3261]() defines dialog, transaction, and the routing management of __SIP__ messages at the stack level. If you develop a scenario that does not comply to these specifications, the call flow cannot be successfully simulated, because the __SIP__ stack does not allow the sending of non-compliant messages through the network. For example, the final response to an `INVITE` request cannot be sent if the __SIP__ server does not use the default `5060` local port, and the destination port for the `ACK` is not specified in the Contact header of the final response message.
 
-However, if an error is caused by a __SIP__ header that is related to the application part, for example, the Call-Info header, the __SIP__ stack allows the sending of the message, and the error is managed by the remote application and by the scenario itself. Media session information in the message body can also cause a similar error. The stack allows the sending of the message, but if no media format is supported by the server, it can refuse the call on its own.
+However, if an error is caused by a __SIP__ header that is related to the application part, for example, the _Call-Info_ header, the __SIP__ stack allows the sending of the message, and the error is managed by the remote application and by the scenario itself. Media session information in the message body can also cause a similar error. The stack allows the sending of the message, but if no media format is supported by the server, it can refuse the call on its own.
 
-As for request and response message headers, the same constraints apply to the __Apache JMeter__ scenarios that apply to the __SIP__ stack API:
+As for request and response message headers, the same constraints apply to the [Apache JMeter][AJUM] scenarios that apply to the __SIP__ stack API:
 * The Request-URI, From, and To headers are mandatory to fill when sending a __SIP__ method related to a new dialog (that is, when sending `INVITE`, `REGISTER`, `NOTIF`, `SUBSCRIBE`, `REFER`, or `PUBLISH` requests).  
 Other mandatory headers are set automatically if you do not define them in the scenario.
   * _CSeq_ is initialized to `1`, and then incremented by `1` for further requests.
@@ -98,3 +98,6 @@ Other mandatory headers are set automatically if you do not define them in the s
 [P]: <Home> (Return to previous chapter)
 [T]: <Home#contents> (See the table of content)
 [N]: <Chapter-2-SIP-JMeter-elements> (Go to the next chapter)
+
+[AJ]: <http://jmeter.apache.org> "Apache JMeter"
+[AJUM]: <http://jmeter.apache.org/usermanual/index.html> "Apache JMeter User Manual"
