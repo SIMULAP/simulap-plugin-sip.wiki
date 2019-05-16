@@ -4,7 +4,7 @@ SIP Plug-in User Documentation
 Reference Guide
 ===
 
-[TOC][T]
+[TOC][T] | [NEXT CHAPTER][N]
 ***
 
 Revision 1.1, May 2019
