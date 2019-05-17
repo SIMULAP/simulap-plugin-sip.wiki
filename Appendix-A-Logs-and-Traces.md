@@ -4,14 +4,14 @@
 # Logs and Traces
 [Apache JMeter][AJ] can be used with `ERROR`, `WARN`, `INFO`, or `DEBUG` log level settings.
 
-| __Level__ | __Description_ |
+| __Level__ | __Description__ |
 |---|---|
 | `ERROR` | Reports if there is an internal problem with plug-in. |
 | `WARN` | Provides a log file that is less detailed than `ERROR`, `INFO`, or `DEBUG`. |
 | `INFO` | Describes the main steps that occur during sampler execution with no additional information required for troubleshooting. |
 | `DEBUG` | Provides a detailed log with information required for troubleshooting. If you need help from the HPE SIMULAP SIP Plugin support team, change the log level to `DEBUG` and send the log file to the support team. `DEBUG` mode gives the support team enough information to understand the problem and resolve it. |
 
-the __SIP__ stack logger can be set too.
+The __SIP__ stack logger can be set too.
 
 ## As system property
 Into the system.properties file, add:
