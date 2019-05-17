@@ -22,7 +22,7 @@ The message body is used to convey information about the media session (port num
 ### Response 
 A response is a _SIP_ message sent from a server to a client, for indicating the status of a request sent from the client to the server.
 
-The first line of a response contains a Status-Code (for example, `100`) and a Reason-Phrase (for example, `Trying`). The _Status-Code_ is intended for use by automata, whereas the __Reason-Phrase__ is intended for the human user.  
+The first line of a response contains a _Status-Code_ (for example, `100`) and a _Reason-Phrase_ (for example, `Trying`). The _Status-Code_ is intended for use by automata, whereas the _Reason-Phrase_ is intended for the human user.  
 The header fields and the message body are similar to those in a request.
 
 If the caller sends information about the media session in the body part of the `INVITE` request, the answer must be included in the body part of the 2xx response. If media information is not included in the `INVITE`, the negotiation must be included in the `2xx` response and the `ACK`.
