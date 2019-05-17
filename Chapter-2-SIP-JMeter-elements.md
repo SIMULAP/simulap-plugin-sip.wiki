@@ -3,13 +3,13 @@
 
 # JMeter elements
 
-The following __SIP__ specific elements are available in the GUI when the __SIP__ plug-in is installed:
+The following _SIP_ specific elements are available in the GUI when the _SIP_ plug-in is installed:
 
 ### SIP node 
-A [Config Element][AJCE] that creates and configures the connection to the __SIP__ network.
+A [Config Element][AJCE] that creates and configures the connection to the _SIP_ network.
 
 ### SIPCommandSampler 
-A Sampler that sends __SIP__ messages through a [SIP node][SSNE] and checks whether a specific __SIP__ message was received by a [SIP node][SSNE]. The following __SIP__ message-related actions are possible:
+A Sampler that sends _SIP_ messages through a [SIP node][SSNE] and checks whether a specific _SIP_ message was received by a [SIP node][SSNE]. The following _SIP_ message-related actions are possible:
 * Send a request
 * Check that a response was received
 * Check that a request was received
@@ -45,7 +45,7 @@ Each sampler returns a result structure that can be used in two ways:
 * It can be analyzed and displayed through a [Apache JMeter][AJ] native [Listener element][AJLE], for example, the [View Results Tree element][AJVRT].
 * It can be used to extract information after the sampler is executed if a [Apache JMeter][AJ] native [Post Processor element][AJPOPE] or a [Apache JMeter][AJ] native [Assertion element][AJAE] is added to the sampler. For example, if a [Response Assertion element][AJRA] is added by right-clicking the sampler and selecting __Add__ → __Assertions__ → __Response Assertion__.
 
-If the result structure returned by a sampler is related to the sending or reception of a __SIP__ request or response, the __SIP__ message content is included as a string in the response message.
+If the result structure returned by a sampler is related to the sending or reception of a _SIP_ request or response, the _SIP_ message content is included as a string in the response message.
 
 ### Related concepts
 See [Adding and configuring SIP samplers][SSCS] page.
@@ -54,7 +54,7 @@ Add [SIPCommandSampler][SSCS] elements to your Test Plan as you add other [sampl
 
 See [Result structure produced by SIP specific samplers][SSRS] page.
 
-You can check the XML result structure of __SIP__ specific samplers both in GUI and command line mode. You can change the format to __CSV__ but note that the __CSV__ output cannot be opened in GUI mode.
+You can check the XML result structure of _SIP_ specific samplers both in GUI and command line mode. You can change the format to _CSV_ but note that the _CSV_ output cannot be opened in GUI mode.
 
 ### Related information
 * http://jmeter.apache.org/usermanual/component_reference.html#samplers
@@ -80,10 +80,10 @@ If you define a _Loop Count_ of `2` or more in a [Thread Group][AJTG], but you w
 ## Timers
 [Timers][AJTE], like [Constant Timer][AJCT], are native [Apache JMeter elements][AJUMCR] that are used to delay the time when a specific sampler is processed. [Timers][AJTE] are processed before the sampler they are added to.
 
-To simulate both the caller and the callee to test a third system, you can use [Constant Timer elements][AJCT] to synchronize the two scenarios. However, it is important to consider the retransmission mechanism defined in the __SIP__ protocol when configuring the timers. If you add timers to samplers that send `100` or `180` __SIP__ response messages at the callee side, it is recommended to specify a small value for the timeout, for example, a thread delay of `100` milliseconds, so that the test scenario is completed fast enough (without generating retransmission of the `INVITE` message on the other side).
+To simulate both the caller and the callee to test a third system, you can use [Constant Timer elements][AJCT] to synchronize the two scenarios. However, it is important to consider the retransmission mechanism defined in the _SIP_ protocol when configuring the timers. If you add timers to samplers that send `100` or `180` _SIP_ response messages at the callee side, it is recommended to specify a small value for the timeout, for example, a thread delay of `100` milliseconds, so that the test scenario is completed fast enough (without generating retransmission of the `INVITE` message on the other side).
 
 The following specific parameters are also related to the timing of scenarios:
-* __SIP__ message reception timeout configured at __SIP__ node level
+* _SIP_ message reception timeout configured at _SIP_ node level
 * reception timeout configured at _SIPCommandSampler_ level
 
 ### Related concepts
@@ -93,7 +93,7 @@ Add the [SIP node element][SSNE] to your [Test Plan][AJTP] as you add other [Con
 
 See [Adding and configuring SIP samplers][SSCS] page.
 
-Add [SIPCommandSampler elements][SSCS] to your [Test Plan][AJTP] as you add other sampler elements in [Apache JMeter][AJ]. After defining the sampler name, _SIP node_ name, and command direction, specify a request method or response code and the __SIP__ message parameters that you want to send or check (depending on command direction).
+Add [SIPCommandSampler elements][SSCS] to your [Test Plan][AJTP] as you add other sampler elements in [Apache JMeter][AJ]. After defining the sampler name, _SIP node_ name, and command direction, specify a request method or response code and the _SIP_ message parameters that you want to send or check (depending on command direction).
 
 ### Related information
 * http://jmeter.apache.org/usermanual/component_reference.html#timers

@@ -3,14 +3,14 @@
 
 # Interaction between SIP nodes, samplers, and peer nodes
 
-A [SIP node configuration element][SSNE] is responsible for creating and configuring the connection to the __SIP__ network.
+A [SIP node configuration element][SSNE] is responsible for creating and configuring the connection to the _SIP_ network.
 
-For each connection to the __SIP__ network, a separate [SIP node element][SSNE] must be defined in [Apache JMeter][AJ]. For example, when [Apache JMeter][AJ] is used to simulate services running on an IN platform, a separate __SIP__ node element is needed for each simulated service.
+For each connection to the _SIP_ network, a separate [SIP node element][SSNE] must be defined in [Apache JMeter][AJ]. For example, when [Apache JMeter][AJ] is used to simulate services running on an IN platform, a separate _SIP_ node element is needed for each simulated service.
 
 The [SIP node context][SSNE] context within the [SIP node configuration element][SSNE] is responsible for the following processes:
-* Managing the physical connection to the __SIP__ network
-* Receiving and storing incoming __SIP__ messages
-* Sending __SIP__ messages based on [SIPCommandSampler][SSCS] requests
+* Managing the physical connection to the _SIP_ network
+* Receiving and storing incoming _SIP_ messages
+* Sending _SIP_ messages based on [SIPCommandSampler][SSCS] requests
 
 Local IP address and local port are defined at the [SIP node][SSNE] level, and the whole network can be accessed from the node.  
 Routing is done based on the parameters defined at sampler level.

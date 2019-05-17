@@ -11,7 +11,7 @@
 | `INFO` | Describes the main steps that occur during sampler execution with no additional information required for troubleshooting. |
 | `DEBUG` | Provides a detailed log with information required for troubleshooting. If you need help from the HPE SIMULAP SIP Plugin support team, change the log level to `DEBUG` and send the log file to the support team. `DEBUG` mode gives the support team enough information to understand the problem and resolve it. |
 
-The __SIP__ stack logger can be set too.
+The _SIP_ stack logger can be set too.
 
 ## As system property
 Into the system.properties file, add:

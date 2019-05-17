@@ -3,14 +3,14 @@
 
 # Adding and configuring SIP samplers
 
-Add [SIPCommandSampler elements][SSCS] to your [Test Plan][AJTP] as you add other sampler elements in [Apache JMeter][AJ]. After defining the sampler name, _SIP node name_, and command direction, specify a request method or response code and the __SIP__ message parameters that you want to send or check (depending on command direction).
+Add [SIPCommandSampler elements][SSCS] to your [Test Plan][AJTP] as you add other sampler elements in [Apache JMeter][AJ]. After defining the sampler name, _SIP node name_, and command direction, specify a request method or response code and the _SIP_ message parameters that you want to send or check (depending on command direction).
 
 To add a [SIPCommandSampler][SSCS], right-click a [Thread Group][AJTG] and select __Add__ → __Sampler__ → __SIPCommandSampler__.
 
 Depending on the fact whether a command is sent or received by the [SIP node][SSNE], [SIPCommandSampler][SSCS] behavior is different:
-* For a command to be sent, each GUI defined header is added in the __SIP__ message and sent along with the GUI defined
+* For a command to be sent, each GUI defined header is added in the _SIP_ message and sent along with the GUI defined
 body part.
-* For a command to be received, the __HPE SIMULAP SIP Plugin__ checks that this command is received. Besides, for the __SIP__ body part and for each __SIP__ message header filled in the GUI, a comparison is done to check if what is received in the message is the same as what is filled in the GUI.
+* For a command to be received, the __HPE SIMULAP SIP Plugin__ checks that this command is received. Besides, for the _SIP_ body part and for each _SIP_ message header filled in the GUI, a comparison is done to check if what is received in the message is the same as what is filled in the GUI.
 
 ## Related concepts
 See [Samplers, Listeners, and Assertions on page 14][SSJES] page.  
@@ -42,7 +42,7 @@ Use this option, for example, if you want to simulate an error case, where:
 
 > __NOTE__: The drop-down list contains the SIP methods defined in the SIP specifications. You cannot specify other SIP methods than what is included in the list.
 
-The following __SIP__ methods are related to a new dialog:
+The following _SIP_ methods are related to a new dialog:
   * `INVITE`
   * `REGISTER`
   * `NOTIFY`
@@ -56,7 +56,7 @@ The local logical dialog ID is mapped to the real dialog identifiers that are se
 9. Select a logical transaction ID from the third drop-down menu, for example, `trans1`.  
 The logical transaction ID is mapped to the branch parameter value created by the SIP stack when sending the message. Use this logical transaction ID when checking the reception of the response to this specific request later in the dialog.
 
-10. Fill the __SIP__ message headers for the request.
+10. Fill the _SIP_ message headers for the request.
 a) Select a header from the drop-down list, and click __Add__.
 The drop-down list contains the header field-names defined in the SIP specifications. If nothing is selected from the drop-down list, when you click __Add__, an empty line is added to the list of headers, and you must double-click the Header name field to specify the header name. For example, Request-URI must be added with this method.
 
@@ -69,7 +69,7 @@ The following headers are mandatory to fill for new dialogs:
   * `From`
   * `To`
   
-There are no mandatory headers for the following __SIP__ Methods:
+There are no mandatory headers for the following _SIP_ Methods:
 * `Re INVITE`
 * `PRACK`
 * `ACK`
@@ -110,17 +110,17 @@ The reception timeout field allows you to specify a reception timeout in millise
 > __IMPORTANT__: This parameter overwrites the global SIP message reception timeout parameter of the [SIP node](SSNE] that is associated with the sampler. For example, you can specify a shorter reception timeout for `100` and `180` provisional responses.
 
 6. Select Response.
-7. Specify a __SIP__ _Status-Code_ in the Which response code field.  
+7. Specify a _SIP_ _Status-Code_ in the Which response code field.  
 Do not specify the _Reason-Phrase_ in this field. You can indicate the _Reason-Phrase_ in the Name field to give a clear overview of the purpose of the sampler within the [Test Plan][AJTP].
 
 8. Select a logical dialog ID from the second drop-down menu, for example, `Dial1`.  
 The local logical dialog ID is mapped to the real dialog identifiers that are sent through the network. Use the same logical dialog ID throughout the SIP dialog while managing outgoing and incoming messages.
 
 9. Select a logical transaction ID from the third drop-down menu, for example, `trans1`.  
-The logical transaction ID is mapped to the branch parameter value created by the __SIP__ stack when sending the message.  
+The logical transaction ID is mapped to the branch parameter value created by the _SIP_ stack when sending the message.  
 Use the same logical transaction ID that was selected for the corresponding [SIPCommandSampler][SSCS] request sent earlier in the dialog.
 
-10. Fill the __SIP__ message headers that you want to check in the incoming response.
+10. Fill the _SIP_ message headers that you want to check in the incoming response.
 a) Select a header from the drop-down list, and click __Add__.  
 The drop-down list contains the header field-names defined in the SIP specifications. If nothing is selected from the drop-down list, when you click __Add__, an empty line is added to the list of headers, and you must double-click the Header name field to specify the header name. For example, Request-URI must be added with this method.
 
@@ -134,11 +134,11 @@ Check the Header name parameter of the corresponding [SIP node config element][S
   * `From`
   * `Call-ID`
 
-> NOTE__: No other headers are mandatory to fill when checking the reception of __SIP__ responses. If no other headers are filled, parameters are reused from the initial `INVITE` message based on the dialog ID and transaction ID selected in the preceding steps.
+> NOTE__: No other headers are mandatory to fill when checking the reception of _SIP_ responses. If no other headers are filled, parameters are reused from the initial `INVITE` message based on the dialog ID and transaction ID selected in the preceding steps.
 
-11. If you want to validate the body part of the received __SIP__ message, scroll down and specify media information in __SDP__ or another appropriate protocol format in the Sip Body part field.
+11. If you want to validate the body part of the received _SIP_ message, scroll down and specify media information in _SDP_ or another appropriate protocol format in the Sip Body part field.
 
-> __NOTE__: The SIPCommandSampler element cannot be used to validate only certain parts of the body of a received __SIP__ message. The sampler compares what is filled in the GUI with the complete body part of the received message, and if they are not identical, the sampler reports an error.
+> __NOTE__: The SIPCommandSampler element cannot be used to validate only certain parts of the body of a received _SIP_ message. The sampler compares what is filled in the GUI with the complete body part of the received message, and if they are not identical, the sampler reports an error.
 
 12. Start the scenario.
 
@@ -166,7 +166,7 @@ The reception timeout field allows you to specify a reception timeout in millise
 > __NOTE__: This parameter overwrites the global SIP message reception timeout parameter of the SIP node that is associated with the sampler.
 
 6. Select Request.
-7. Select a __SIP__ method from the first drop-down menu, for example, `INVITE`.
+7. Select a _SIP_ method from the first drop-down menu, for example, `INVITE`.
 
 **NOTE**: The drop-down list contains the SIP methods defined in the SIP specifications. You cannot specify other SIP methods than what is included in the list.
 8. Select a logical dialog ID from the second drop-down menu, for example, `Dial1`.
@@ -220,17 +220,17 @@ Start [Apache JMeter][AJ] in GUI mode, then add and configure a [SIP node elemen
 If you are unsure, check the Node name parameter of the appropriate [SIP node config element][SSNE].
 4. Select `Send`.
 5. Select `Response`.
-6. Specify a __SIP__ _Status-Code_ in the _Which_ response code field.  
+6. Specify a _SIP_ _Status-Code_ in the _Which_ response code field.  
 Do not specify the _Reason-Phrase_ in this field. You can indicate the _Reason-Phrase _in the Name field to give a clear overview of the purpose of the sampler within the Test Plan.
 
 7. Select a logical dialog ID from the second drop-down menu, for example, `Dial1`.  
-The local logical dialog ID is mapped to the real dialog identifiers that are sent through the network. Use the same logical dialog ID throughout the __SIP__ dialog while managing outgoing and incoming messages.
+The local logical dialog ID is mapped to the real dialog identifiers that are sent through the network. Use the same logical dialog ID throughout the _SIP_ dialog while managing outgoing and incoming messages.
 
 8. Select a logical transaction ID from the third drop-down menu, for example, `trans1`.  
 The logical transaction ID is mapped to the branch parameter value created by the SIP stack when sending the message.  
 Use the same logical transaction ID that was selected for the corresponding request received earlier in the dialog.
 
-9. Fill the __SIP__ message headers for the request.
+9. Fill the _SIP_ message headers for the request.
   * Select a header from the drop-down list, and click __Add__.  
 The drop-down list contains the header field-names defined in the SIP specifications. If nothing is selected from the drop-down list, when you click __Add__, an empty line is added to the list of headers, and you must double-click the Header name field to specify the header name. For example, _Request-URI_ must be added with this method.
 
@@ -239,9 +239,9 @@ The drop-down list contains the header field-names defined in the SIP specificat
   * Double-click the Header value field for the headers that you do not want to leave empty, and specify a value for each of them.
   * Use the Up and Down buttons to change the location of a selected header.
 
-> __NOTE__: No headers are mandatory in __SIP__ responses. However, if the local port is not the default __SIP__ `5060`, you must specify a destination for the `ACK` in the _Contact_ header. If no headers are filled, parameters are reused from the initial `INVITE` message based on the dialog ID and transaction ID selected in the preceding steps.
+> __NOTE__: No headers are mandatory in _SIP_ responses. However, if the local port is not the default _SIP_ `5060`, you must specify a destination for the `ACK` in the _Contact_ header. If no headers are filled, parameters are reused from the initial `INVITE` message based on the dialog ID and transaction ID selected in the preceding steps.
 
-10. Scroll down to the __Sip__ Body part field, and specify media information in __SDP__ or another appropriate protocol format.
+10. Scroll down to the _SIP_ Body part field, and specify media information in _SDP_ or another appropriate protocol format.
 11. Start the scenario.
 
 ### Related concepts

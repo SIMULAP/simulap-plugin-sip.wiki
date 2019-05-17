@@ -18,7 +18,7 @@ This guide provides information about the operation of the __HPE SIMULAP SIP Plu
 This guide is intended for testers and test scenario developers.  
 The reader is assumed to be familiar with the following topics and tools:
 * [Apache JMeter][AJUM] basics
-* __SIP__ protocol
+* _SIP_ protocol
 
 ## Document history
 

@@ -32,7 +32,7 @@ Add the _SIP node name_ that must be referenced in other elements of the [Test P
 * _Automatic answer delay_ (only used in _Performance_ mode)  
 Delay in milliseconds when an incoming request is automatically answered. This property is used only in performance mode.
 * _SIP message reception timeout_  
-Specify the __SIP__ message reception timeout in milliseconds. The default value is `5000` milliseconds. If a sampler that is configured to check the reception of a specific request or response cannot find the message immediately in the reception queue, it waits until this timeout period before reporting that the message was not received.
+Specify the _SIP_ message reception timeout in milliseconds. The default value is `5000` milliseconds. If a sampler that is configured to check the reception of a specific request or response cannot find the message immediately in the reception queue, it waits until this timeout period before reporting that the message was not received.
 
 > __NOTE__: The default value of 5000 milliseconds is used by the node even if the SIP message reception timeout field is empty.
 
