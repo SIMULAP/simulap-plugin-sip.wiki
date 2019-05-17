@@ -32,7 +32,7 @@ The reader is assumed to be familiar with the following topics and tools:
 ## Where to get more information
 See [Official JMeter documentation](http://jmeter.apache.org/usermanual/).
 
-## documentation conventions
+## Documentation conventions
 The documents use the following symbolic conventions:
 
 | Convention | Description |

@@ -67,14 +67,14 @@ Intertwined dialogs with several dialog IDs can be used in functional testing, f
 
 Dialog ID and transaction ID management for intertwined dialogs illustrated in [Figure 3](#figure-3-dialog-id-and-transaction-id-management-for-intertwined-dialogs) shows an example call flow where two logical dialog IDs are used to differentiate between two intertwined dialogs. The same logical transaction ID (`trans1`) is used for all transactions, because each transaction is closed before the next transaction is started.
 
-> __NOTE__: In a non-intertwined scenario, where the first dialog is closed before the next dialog is started, the Dial1 logical dialog ID can be reused in the second dialog.
+> __NOTE__: In a non-intertwined scenario, where the first dialog is closed before the next dialog is started, the `Dial1` logical dialog ID can be reused in the second dialog.
 
 ![Figure 3: Dialog ID and transaction ID management for intertwined dialogs](images/DialogsTransactions.png "Figure 3: Dialog ID and transaction ID management for intertwined dialogs")
 ###### Figure 3: Dialog ID and transaction ID management for intertwined dialogs
 
 ### Early media call flow with intertwined transactions
 An example for intertwined transactions within a dialog is the early media call flow illustrated in [Figure 4](#figure-4-dialog-id-and-transaction-id-management-for-an-early-media-call-flow).  
-User agent A is emulated with [Apache JMeter][AJ] and two logical transaction IDs are used to differentiate between the `200 OK` response to the `PRACK` request and the `200 OK` response that closes the `INVITE` transaction. trans1, which is the logical _transaction ID_ for the __SIP__ messages within the `INVITE` transaction, is reused after the `INVITE` transaction is closed.
+User agent A is emulated with [Apache JMeter][AJ] and two logical transaction IDs are used to differentiate between the `200 OK` response to the `PRACK` request and the `200 OK` response that closes the `INVITE` transaction. `trans1`, which is the logical _transaction ID_ for the __SIP__ messages within the `INVITE` transaction, is reused after the `INVITE` transaction is closed.
 
 ![Figure 4: Dialog ID and transaction ID management for an early media call flow](images/DialogsTransactionsEarlyMedia.png "Figure 4: Dialog ID and transaction ID management for an early media call flow")
 ###### Figure 4: Dialog ID and transaction ID management for an early media call flow
