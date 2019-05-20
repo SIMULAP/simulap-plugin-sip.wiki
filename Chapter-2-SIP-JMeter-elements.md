@@ -112,7 +112,7 @@ Add [SIPCommandSampler elements][SSCS] to your [Test Plan][AJTP] as you add othe
 [AJLE]: <http://jmeter.apache.org/usermanual/component_reference.html#listeners> "Apache JMeter Listener Elements"
 [AJLCE]: <http://jmeter.apache.org/usermanual/component_reference.html#logic_controllers> "Apache JMeter Logic Controller"
 [AJOOC]: <http://jmeter.apache.org/usermanual/component_reference.html#Once_Only_Controller> "Apache JMeter Once Only Controller"
-[AJPOPE]: <http://jmeter.apache.org/usermanual/component_reference.html#post_processors> "Apache JMeter Post Processors"
+[AJPOPE]: <http://jmeter.apache.org/usermanual/component_reference.html#postprocessors> "Apache JMeter Post Processors"
 [AJRA]: <http://jmeter.apache.org/usermanual/component_reference.html#Response_Assertion> "Apache JMeter Response Assertion"
 [AJSC]: <http://jmeter.apache.org/usermanual/component_reference.html#Simple_Controller> "Apache JMeter Simple Controller"
 [AJSE]: <http://jmeter.apache.org/usermanual/component_reference.html#samplers> "Apache JMeter Sampler Elements"
