@@ -1,4 +1,4 @@
-[PREVIOUS CHAPTER][P] | [TOC][T] | [NEXT CHAPTER][N]
+[PREVIOUS CHAPTER][P] | [TOC][C] | [NEXT CHAPTER][N]
 ***
 
 # Dialog management and transaction identification
@@ -80,10 +80,10 @@ User agent A is emulated with [Apache JMeter][AJ] and two logical transaction ID
 ###### Figure 4: Dialog ID and transaction ID management for an early media call flow
 
 ***
-[PREVIOUS CHAPTER][P] | [TOC][T] | [NEXT CHAPTER][N]
+[PREVIOUS CHAPTER][P] | [TOC][C] | [NEXT CHAPTER][N]
 
 [P]: <Chapter-3-Interaction-between-SIP-nodes\,-samplers-and-peer-nodes> (Return to previous chapter)
-[T]: <Home#contents> (See the table of content)
+[C]: <Home#contents> (See the table of content)
 [N]: <Chapter-5-Adding-and-configuring-SIP-nodes> (Go to the next chapter)
 
 [AJ]: <http://jmeter.apache.org/> "Apache JMeter"

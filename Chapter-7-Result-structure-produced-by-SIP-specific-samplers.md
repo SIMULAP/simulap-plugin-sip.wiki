@@ -1,4 +1,4 @@
-[PREVIOUS CHAPTER][P] | [TOC][T] | [NEXT CHAPTER][N]
+[PREVIOUS CHAPTER][P] | [TOC][C] | [NEXT CHAPTER][N]
 ***
 
 # Result structure produced by SIP specific samplers
@@ -83,38 +83,19 @@ The result of the scenario execution will be included in this file.
 The result tree structure is displayed in the GUI.
 
 ***
-[PREVIOUS CHAPTER][P] | [TOC][T] | [NEXT CHAPTER][N]
+[PREVIOUS CHAPTER][P] | [TOC][C] | [NEXT CHAPTER][N]
 
 [P]: <Chapter-6-Adding-and-configuring-SIP-samplers> (Return to previous chapter)
-[T]: <Home#contents> (See the table of content)
+[C]: <Home#contents> (See the table of content)
 [N]: <Appendix-A-Logs-and-Traces> (Go to the next chapter)
 
 [AJ]: <http://jmeter.apache.org/> "Apache JMeter"
-[AJAE]: <http://jmeter.apache.org/usermanual/component_reference.html#assertions> "Apache JMeter Assertion Elements"
-[AJCE]: <http://jmeter.apache.org/usermanual/component_reference.html#config_elements> "Apache JMeter Configuration Elements"
-[AJCT]: <http://jmeter.apache.org/usermanual/component_reference.html#Constant_Timer> "Apache JMeter Constant Timer"
 [AJLE]: <http://jmeter.apache.org/usermanual/component_reference.html#listeners> "Apache JMeter Listener Elements"
-[AJLCE]: <http://jmeter.apache.org/usermanual/component_reference.html#logic_controllers> "Apache JMeter Logic Controller"
-[AJOOC]: <http://jmeter.apache.org/usermanual/component_reference.html#Once_Only_Controller> "Apache JMeter Once Only Controller"
-[AJPOPE]: <http://jmeter.apache.org/usermanual/component_reference.html#postprocessors> "Apache JMeter Post Processors"
 [AJRA]: <http://jmeter.apache.org/usermanual/component_reference.html#Response_Assertion> "Apache JMeter Response Assertion"
-[AJSC]: <http://jmeter.apache.org/usermanual/component_reference.html#Simple_Controller> "Apache JMeter Simple Controller"
-[AJSE]: <http://jmeter.apache.org/usermanual/component_reference.html#samplers> "Apache JMeter Sampler Elements"
-[AJTC]: <http://jmeter.apache.org/usermanual/component_reference.html#Transaction_Controller> "Apache JMeter Transaction Controller"
-[AJTE]: <http://jmeter.apache.org/usermanual/component_reference.html#timers> "Apache JMeter Timer Elements"
 [AJTG]: <http://jmeter.apache.org/usermanual/component_reference.html#Thread_Group> "Apache JMeter Thread Group"
 [AJTP]: <http://jmeter.apache.org/usermanual/component_reference.html#Test_Plan> "Apache JMeter Test Plan"
-[AJUM]: <http://jmeter.apache.org/usermanual/index.html> "Apache JMeter User Manual"
-[AJUMCR]: <http://jmeter.apache.org/usermanual/component_reference.html> "Apache JMeter Component Reference"
 [AJVRT]: <http://jmeter.apache.org/usermanual/component_reference.html#View_Results_Tree> "Apache JMeter View Result Tree Element"
 
-[SSJE]: <Chapter-2-SIP-JMeter-elements> "HPE SIMULAP JMeter elements"
 [SSJES]: <Chapter-2-SIP-JMeter-elements#samplers-listeners-and-assertions> "HPE SIMULAP JMeter Samplers, Listeners and Assertions elements"
-[SSJET]: <Chapter-2-SIP-JMeter-elements#timers> "HPE SIMULAP JMeter Timer elements"
-[SINS]: <Chapter-3-Interaction-between-SIP-nodes,-samplers,-and-peer-nodes> "Interaction between SIP nodes, samplers, and peer nodes"
-[SDTS]: <Chapter-4-Dialog-management-and-transaction-identification> "Dialog management and transaction identification"
-[SDTSD]: <Chapter-4-Dialog-management-and-transaction-identification#dialog-id-management> "Dialog ID management"
-[SDTST]: <Chapter-4-Dialog-management-and-transaction-identification#transaction-id-management> "Transaction ID management"
 [SSNE]: <Chapter-5-Adding-and-configuring-SIP-nodes> "HPE SIMULAP SIP Node"
 [SSCS]: <Chapter-6-Adding-and-configuring-SIP-samplers> "HPE SIMULAP SIPCommandSampler"
-[SSRS]: <Chapter-7-Result-structure-produced-by-SIP-specific-samplers> "HPE SIMULAP SIP Result Structure"

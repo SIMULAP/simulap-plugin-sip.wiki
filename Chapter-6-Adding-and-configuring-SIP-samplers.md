@@ -1,4 +1,4 @@
-[PREVIOUS CHAPTER][P] | [TOC][T] | [NEXT CHAPTER][N]
+[PREVIOUS CHAPTER][P] | [TOC][C] | [NEXT CHAPTER][N]
 ***
 
 # Adding and configuring SIP samplers
@@ -249,10 +249,10 @@ See [Adding and configuring SIP nodes][SSNE] page.
 Add the [SIP node element][SSNE] to your Test Plan as you add other [Config Elements][AJCE] in [Apache JMeter][AJ]. Define the _SIP Node name_, _SIP Node context_ parameters, and _SIP Stack endpoint_ parameters.
 
 ***
-[PREVIOUS CHAPTER][P] | [TOC][T] | [NEXT CHAPTER][N]
+[PREVIOUS CHAPTER][P] | [TOC][C] | [NEXT CHAPTER][N]
 
 [P]: <Chapter-5-Adding-and-configuring-SIP-nodes> (Return to previous chapter)
-[T]: <Home#contents> (See the table of content)
+[C]: <Home#contents> (See the table of content)
 [N]: <Chapter-7-Result-structure-produced-by-SIP-specific-samplers> (Go to the next chapter)
 
 [AJ]: <http://jmeter.apache.org/> "Apache JMeter"

@@ -1,4 +1,4 @@
-[PREVIOUS CHAPTER][P] | [TOC][T] | [NEXT CHAPTER][N]
+[PREVIOUS CHAPTER][P] | [TOC][C] | [NEXT CHAPTER][N]
 ***
 
 # Adding and configuring SIP nodes
@@ -60,10 +60,10 @@ Select the header name to be used to identify a call in case of incoming calls.
 Depending on the service you want to test, you can sort the incoming calls based on the `To`, `From` or `Request-URI` header value.
 
 ***
-[PREVIOUS CHAPTER][P] | [TOC][T] | [NEXT CHAPTER][N]
+[PREVIOUS CHAPTER][P] | [TOC][C] | [NEXT CHAPTER][N]
 
 [P]: <Chapter-4-Dialog-management-and-transaction-identification> (Return to previous chapter)
-[T]: <Home#contents> (See the table of content)
+[C]: <Home#contents> (See the table of content)
 [N]: <Chapter-6-Adding-and-configuring-SIP-samplers> (Go to the next chapter)
 
 [AJ]: <http://jmeter.apache.org/> "Apache JMeter"

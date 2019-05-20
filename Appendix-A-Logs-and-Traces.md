@@ -1,4 +1,4 @@
-[PREVIOUS CHAPTER][P] | [TOC][T]
+[PREVIOUS CHAPTER][P] | [TOC][C]
 ***
 
 # Logs and Traces
@@ -32,10 +32,10 @@ Add 2 _User Defined Variables_ into your [Test Plan][AJTP]:
 > __NOTE__: defining such user defined variable overrides system property's value.
 
 ***
-[PREVIOUS CHAPTER][P] | [TOC][T]
+[PREVIOUS CHAPTER][P] | [TOC][C]
 
 [P]: <Chapter-7-Result-structure-produced-by-SIP-specific-samplers> (Return to previous chapter)
-[T]: <Home#contents> (See the table of content)
+[C]: <Home#contents> (See the table of content)
 
 [AJ]: <http://jmeter.apache.org/> "Apache JMeter"
 [AJTP]: <http://jmeter.apache.org/usermanual/component_reference.html#Test_Plan> "Apache JMeter Test Plan"

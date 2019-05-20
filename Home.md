@@ -4,7 +4,7 @@ SIP Plug-in User Documentation
 Reference Guide
 ===
 
-[TOC][T] | [NEXT CHAPTER][N]
+[TOC][C] | [NEXT CHAPTER][N]
 ***
 
 `Revision 1.1, May 2019`
@@ -115,10 +115,10 @@ The documents use the following style conventions for related information at the
 * [Figure 4: Dialog ID and transaction ID management for an early media call flow](Chapter-4-Dialog-management-and-transaction-identification#figure-4-dialog-id-and-transaction-id-management-for-an-early-media-call-flow)
 
 ***
-[TOC][T] | [NEXT CHAPTER][N]
+[TOC][C] | [NEXT CHAPTER][N]
 
 [N]: <Chapter-1-Introduction> (Go to the next chapter)
-[T]: <Home#contents> (See the table of content)
+[C]: <Home#contents> (See the table of content)
 
 [AJ]: <http://jmeter.apache.org/> "Apache JMeter"
 [AJAE]: <http://jmeter.apache.org/usermanual/component_reference.html#assertions> "Apache JMeter Assertion Elements"

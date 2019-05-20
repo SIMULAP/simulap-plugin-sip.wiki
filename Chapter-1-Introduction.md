@@ -1,4 +1,4 @@
-[PREVIOUS CHAPTER][P] | [TOC][T] | [NEXT CHAPTER][N]
+[PREVIOUS CHAPTER][P] | [TOC][C] | [NEXT CHAPTER][N]
 ***
 
 # Introduction
@@ -93,10 +93,10 @@ Other mandatory headers are set automatically if you do not define them in the s
 * For _SIP_ responses, no headers are mandatory to fill (except for the Contact header in final responses to `INVITE` requests if the local port is not `5060`).
 
 ***
-[PREVIOUS CHAPTER][P] | [TOC][T] | [NEXT CHAPTER][N]
+[PREVIOUS CHAPTER][P] | [TOC][C] | [NEXT CHAPTER][N]
 
 [P]: <Home> (Return to previous chapter)
-[T]: <Home#contents> (See the table of content)
+[C]: <Home#contents> (See the table of content)
 [N]: <Chapter-2-SIP-JMeter-elements> (Go to the next chapter)
 
 [AJ]: <http://jmeter.apache.org> "Apache JMeter"

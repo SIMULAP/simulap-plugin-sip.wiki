@@ -1,4 +1,4 @@
-[PREVIOUS CHAPTER][P] | [TOC][T] | [NEXT CHAPTER][N]
+[PREVIOUS CHAPTER][P] | [TOC][C] | [NEXT CHAPTER][N]
 ***
 
 # JMeter elements
@@ -99,10 +99,10 @@ Add [SIPCommandSampler elements][SSCS] to your [Test Plan][AJTP] as you add othe
 * http://jmeter.apache.org/usermanual/component_reference.html#timers
 
 ***
-[PREVIOUS CHAPTER][P] | [TOC][T] | [NEXT CHAPTER][N]
+[PREVIOUS CHAPTER][P] | [TOC][C] | [NEXT CHAPTER][N]
 
 [P]: <Chapter-1-Introduction> (Return to previous chapter)
-[T]: <Home#contents> (See the table of content)
+[C]: <Home#contents> (See the table of content)
 [N]: <Chapter-3-Interaction-between-SIP-nodes\,-samplers-and-peer-nodes> (Go to the next chapter)
 
 [AJ]: <http://jmeter.apache.org/> "Apache JMeter"
