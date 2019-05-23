@@ -102,6 +102,7 @@ The documents use the following style conventions for related information at the
   * [Checking the result structure in command line mode](Chapter-7-Result-structure-produced-by-SIP-specific-samplers#checking-the-result-structure-in-command-line-mode)
   * [Opening result XML files in GUI mode](Chapter-7-Result-structure-produced-by-SIP-specific-samplers#opening-result-xml-files-in-gui-mode)
 * [Appendix A: Logs and Traces](Appendix-A-Logs-and-Traces)
+* [Appendix B: Statistics](Appendix-B-Statistics)
 
 # List of tables
 

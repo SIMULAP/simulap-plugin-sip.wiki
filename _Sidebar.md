@@ -7,3 +7,4 @@
 * [Chapter 6: Adding and configuring SIP samplers](Chapter-6-Adding-and-configuring-SIP-samplers)
 * [Chapter 7: Result structure produced by SIP specific samplers](Chapter-7-Result-structure-produced-by-SIP-specific-samplers)
 * [Appendix A: Logs and Traces](Appendix-A-Logs-and-Traces)
+* [Appendix B: Statistics](Appendix-B-Statistics)
