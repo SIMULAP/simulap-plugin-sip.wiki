@@ -1,20 +1,19 @@
-[PREVIOUS CHAPTER][P] | [TOC][C] | [NEXT CHAPTER][N]
-***
-
 # Result structure produced by SIP specific samplers
 
-You can check the XML result structure of _SIP_ specific samplers both in GUI and command line mode. You can change the format to _CSV_ but note that the _CSV_ output cannot be opened in GUI mode.
+[PREVIOUS CHAPTER][P] | [TOC][C] | [NEXT CHAPTER][N]
+***
+You can check the XML result structure of __SIP__ specific samplers both in GUI and command line mode. You can change the format to _CSV_ but note that the _CSV_ output cannot be opened in GUI mode.
 
-###### Related concepts
+##### Related concepts
 See [Samplers, Listeners and Assertions][SSJES] page.  
 [SIPCommandSampler][SSCS] is a sampler that can be added to [Thread Groups][AJTG]. Sampler results can be displayed through JMeter native elements, for example, through [Listener elements][AJLE].
 
-## Checking sampler result structure in GUI mode
+# Checking sampler result structure in GUI mode
 
-###### About this task
+##### About this task
 The results structure of a sampler depends on sampler configuration.
 
-###### Procedure
+##### Procedure
 1. Start [Apache JMeter][AJ] in GUI mode.
 2. Add and configure a [SIP node element][SSNE] and a corresponding [Thread Group][AJTG] with a [SIPCommandSampler][SSCS] in your [Test Plan][AJTP].
 3. Add a [Listener element][AJLE] to your [Test Plan][AJTP].
@@ -25,7 +24,7 @@ If you added the [View Results Tree listener element][AJVRT] to your [Test Plan]
 – The sampler itself fails.
 – A [Response assertion][AJRA] that is added to the sampler returns an error.
 – In the Sampler result tab of the View Results Tree element, the Response message is listed with the result of the sampler.
-– If it is executed without an error, the complete text of the sent or received _SIP_ message is included in the Response message field, as shown in the following example:  
+– If it is executed without an error, the complete text of the sent or received __SIP__ message is included in the Response message field, as shown in the following example:  
 It is the response message of a sampler that is configured to send a `200 OK` message. For samplers that are configured to check the reception of a message, the Success string is added to indicate that the messages was received.
 
 ```
@@ -46,14 +45,14 @@ Response message: Failure. differences :
 CSeq check failed: CSeq:3 BYE:CSeq: 2UPDATE.
 ```
 
-It is the response message of a sampler that is configured to check the reception of a _SIP_ message. The first value (`3 BYE`) is the expected value, the second value (`2 UPDATE`) is the received value.
+It is the response message of a sampler that is configured to check the reception of a __SIP__ message. The first value (`3 BYE`) is the expected value, the second value (`2 UPDATE`) is the received value.
 
 > __NOTE__: If the issue is caused by multiple headers, all the differences are listed.
 
 
-## Checking the result structure in command line mode
+# Checking the result structure in command line mode
 
-###### Procedure
+##### Procedure
 
 1. Start JMeter in command line mode with the following command `-l` option:
 
@@ -68,9 +67,9 @@ The result of the scenario execution will be included in this file.
 3. Add and configure a [SIP node element][SSNE] and a corresponding Thread Group with a [SIPCommandSampler][SSCS] in your [Test Plan][AJTP] and start the scenario.
 4. Open the output file GUI in mode.
 
-## Opening result XML files in GUI mode
+# Opening result XML files in GUI mode
 
-###### Procedure
+##### Procedure
 1. Start [Apache JMeter][AJ] in GUI mode and open the Test Plan that the result XML file is associated to.
 
 > __NOTE__: Any [Test Plan][AJTP] can be used for this purpose but it is recommended to open the associated Test Plan because it helps to interpret the results.
@@ -79,15 +78,15 @@ The result of the scenario execution will be included in this file.
 3. Click Browse and browse for the result file that was saved in XML output format.
 4. Select the result file.
 
-###### Results
+##### Results
 The result tree structure is displayed in the GUI.
 
 ***
 [PREVIOUS CHAPTER][P] | [TOC][C] | [NEXT CHAPTER][N]
 
-[P]: <Chapter-6-Adding-and-configuring-SIP-samplers> (Return to previous chapter)
+[P]: <SIP--User--Documentation--Chapter--6> (Return to previous chapter)
 [C]: <Home#contents> (See the table of content)
-[N]: <Appendix-A-Logs-and-Traces> (Go to the next chapter)
+[N]: <SIP--User--Documentation--Appendix--A> (Go to the next chapter)
 
 [AJ]: <http://jmeter.apache.org/> "Apache JMeter"
 [AJLE]: <http://jmeter.apache.org/usermanual/component_reference.html#listeners> "Apache JMeter Listener Elements"
@@ -96,6 +95,6 @@ The result tree structure is displayed in the GUI.
 [AJTP]: <http://jmeter.apache.org/usermanual/component_reference.html#Test_Plan> "Apache JMeter Test Plan"
 [AJVRT]: <http://jmeter.apache.org/usermanual/component_reference.html#View_Results_Tree> "Apache JMeter View Result Tree Element"
 
-[SSJES]: <Chapter-2-SIP-JMeter-elements#samplers-listeners-and-assertions> "HPE SIMULAP JMeter Samplers, Listeners and Assertions elements"
-[SSNE]: <Chapter-5-Adding-and-configuring-SIP-nodes> "HPE SIMULAP SIP Node"
-[SSCS]: <Chapter-6-Adding-and-configuring-SIP-samplers> "HPE SIMULAP SIPCommandSampler"
+[SSJES]: <SIP--User--Documentation--Chapter--2#samplers-listeners-and-assertions> "HPE SIMULAP JMeter Samplers, Listeners and Assertions elements"
+[SSNE]: <SIP--User--Documentation--Chapter--5> "HPE SIMULAP SIP Node"
+[SSCS]: <SIP--User--Documentation--Chapter--6> "HPE SIMULAP SIPCommandSampler"

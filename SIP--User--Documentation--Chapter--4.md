@@ -1,28 +1,29 @@
+Dialog management and transaction identification
+===
+
 [PREVIOUS CHAPTER][P] | [TOC][C] | [NEXT CHAPTER][N]
 ***
-
-# Dialog management and transaction identification
 
 __HPE SIMULAP SIP plugin__ allows you to handle dialog IDs and transaction IDs locally in a logical manner. Logical IDs are mapped to the real IDs that are created by the stack.
 
 The following parameters are the most important for dialog management and transaction identification in this plug-in:
 
-* Dialog ID  
-The unique identifier of a _SIP_ dialog, which consist of the _Call-Id_, the remote tag, and the local tag values. The logical _dialog ID_ used in this plug-in is mapped to the real IDs that are sent through the network.
-* Transaction ID  
+* _Dialog ID_  
+The unique identifier of a __SIP__ dialog, which consist of the _Call-Id_, the remote tag, and the local tag values. The logical _dialog ID_ used in this plug-in is mapped to the real IDs that are sent through the network.
+* _Transaction ID_  
 The unique identifier of a SIP transaction, which is identical to the branch parameter value in the Via header field. The logical _transaction ID_ used in this plug-in is mapped to the real ID value that is sent through the network.
-* Session max life time  
-The _SIP node_ parameter that determines the maximum _SIP_ dialog lifetime for _SIP_ messages. It is used mainly in performance mode. As soon as a dialog is created (either because the [SIP node][SSNE] receives or sends an appropriate request), a timer is started to limit the dialog duration. If the timer expires before the dialog is not ended, a `CANCEL` is automatically sent by the [SIP node][SSNE]. This allows avoiding local dialog leakage in case of a remote issue.
+* _Session max life time_  
+The _SIP node_ parameter that determines the maximum __SIP__ dialog lifetime for __SIP__ messages. It is used mainly in performance mode. As soon as a dialog is created (either because the [SIP node][SSNE] receives or sends an appropriate request), a timer is started to limit the dialog duration. If the timer expires before the dialog is not ended, a `CANCEL` is automatically sent by the [SIP node][SSNE]. This allows avoiding local dialog leakage in case of a remote issue.
 
-###### Related concepts
+##### Related concepts
 See [Interaction between SIP nodes, samplers, and peer nodes][SINS] page.
 
-A [SIP node configuration element][SSNE] is responsible for creating and configuring the connection to the _SIP_ network.
+A [SIP node configuration element][SSNE] is responsible for creating and configuring the connection to the __SIP__ network.
 
-## Dialog ID management
-The _SIP_ messages of concurrent dialogs are differentiated by their dialog IDs. Each _SIP_ message is associated with a _dialog ID_ to indicate which _SIP_ dialog they belong to.
+# Dialog ID management
+The __SIP__ messages of concurrent dialogs are differentiated by their dialog IDs. Each __SIP__ message is associated with a _dialog ID_ to indicate which __SIP__ dialog they belong to.
 
-At _SIP_ stack level, the dialog is identified at each _User Agent_ (_UA_) with a _dialog ID_, which consists of the following values:
+At __SIP__ stack level, the dialog is identified at each _User Agent_ (_UA_) with a _dialog ID_, which consists of the following values:
 * `Call-ID` header value
 * _Local_ tag of the `From` header
 * _Remote_ tag of the `To` header
@@ -42,10 +43,10 @@ These _dialog IDs_ are created and used locally at application level without kno
 
 > __IMPORTANT__: The _dialog ID_ index is related to only one thread. If the thread group has several threads in parallel, `Dial1` is mapped to a different dialog ID in each thread when the stack creates the real _dialog ID_ that is sent through the network. In the context of the same thread, the logical _dialog ID_ can be reused as soon as a dialog is ended.
 
-## Transaction ID management
-_SIP_ is a transactionnal protocol: interactions between components take place in a series of independent message exchanges. Concurrent transactions are differentiated by their transaction IDs. Each _SIP_ message is associated with a _transaction ID_ to indicate which _SIP_ transaction they belong to.
+# Transaction ID management
+__SIP__ is a transactionnal protocol: interactions between components take place in a series of independent message exchanges. Concurrent transactions are differentiated by their transaction IDs. Each __SIP__ message is associated with a _transaction ID_ to indicate which __SIP__ transaction they belong to.
 
-At _SIP_ stack level, the branch parameter in the _Via_ header field value serves as a transaction identifier, and it is used by proxies to detect loops. You can use the [Apache JMeter GUI][AJUM] to specify the branch parameter value manually or you can allow the stack to generate it automatically.
+At __SIP__ stack level, the branch parameter in the _Via_ header field value serves as a transaction identifier, and it is used by proxies to detect loops. You can use the [Apache JMeter GUI][AJUM] to specify the branch parameter value manually or you can allow the stack to generate it automatically.
 
 At application level, local _transaction IDs_ are used and these IDs are mapped to the branch IDs throughout the message exchange. It allows creating and using the following _transaction IDs_:
 * `trans1`
@@ -54,15 +55,15 @@ At application level, local _transaction IDs_ are used and these IDs are mapped 
 * `trans4`
 * `trans5`
 
-These _transaction IDs_ are created and used only locally to identify a request and the corresponding responses sent or received within a _SIP_ dialog, and can be reused in a parallel dialog.
+These _transaction IDs_ are created and used only locally to identify a request and the corresponding responses sent or received within a __SIP__ dialog, and can be reused in a parallel dialog.
 
 _Transaction IDs_ can be reused within the same dialog as well. As soon as the message exchange identified with a _transaction ID_ is complete in the context of a _dialog ID_, the same _transaction ID_ can be reused for another exchange within the same dialog.
 
-> __NOTE__: Even though _transaction IDs_ can be reused, it is recommended not to reuse them within a dialog. The [Test Plan][AJTP] is easier to follow if there is a clear mapping between the logical _transaction IDs_ and the _SIP_ network transactions.
+> __NOTE__: Even though _transaction IDs_ can be reused, it is recommended not to reuse them within a dialog. The [Test Plan][AJTP] is easier to follow if there is a clear mapping between the logical _transaction IDs_ and the __SIP__ network transactions.
 
-## SIP message exchange examples
+# SIP message exchange examples
 
-### Intertwined dialogs
+## Intertwined dialogs
 Intertwined dialogs with several dialog IDs can be used in functional testing, for example, if the emulated user agent initiates a dialog while, at the same time, another dialog is expected to be initiated remotely. In this case, separate logical dialog IDs (`Dial1` and `Dial2`) are used for identifying the messages of the locally initiated dialog and the remotely initiated dialog.
 
 Dialog ID and transaction ID management for intertwined dialogs illustrated in [Figure 3](#figure-3-dialog-id-and-transaction-id-management-for-intertwined-dialogs) shows an example call flow where two logical dialog IDs are used to differentiate between two intertwined dialogs. The same logical transaction ID (`trans1`) is used for all transactions, because each transaction is closed before the next transaction is started.
@@ -72,9 +73,9 @@ Dialog ID and transaction ID management for intertwined dialogs illustrated in [
 ![Figure 3: Dialog ID and transaction ID management for intertwined dialogs](images/DialogsTransactions.png "Figure 3: Dialog ID and transaction ID management for intertwined dialogs")
 ###### Figure 3: Dialog ID and transaction ID management for intertwined dialogs
 
-### Early media call flow with intertwined transactions
+## Early media call flow with intertwined transactions
 An example for intertwined transactions within a dialog is the early media call flow illustrated in [Figure 4](#figure-4-dialog-id-and-transaction-id-management-for-an-early-media-call-flow).  
-User agent A is emulated with [Apache JMeter][AJ] and two logical transaction IDs are used to differentiate between the `200 OK` response to the `PRACK` request and the `200 OK` response that closes the `INVITE` transaction. `trans1`, which is the logical _transaction ID_ for the _SIP_ messages within the `INVITE` transaction, is reused after the `INVITE` transaction is closed.
+User agent A is emulated with [Apache JMeter][AJ] and two logical transaction IDs are used to differentiate between the `200 OK` response to the `PRACK` request and the `200 OK` response that closes the `INVITE` transaction. `trans1`, which is the logical _transaction ID_ for the __SIP__ messages within the `INVITE` transaction, is reused after the `INVITE` transaction is closed.
 
 ![Figure 4: Dialog ID and transaction ID management for an early media call flow](images/DialogsTransactionsEarlyMedia.png "Figure 4: Dialog ID and transaction ID management for an early media call flow")
 ###### Figure 4: Dialog ID and transaction ID management for an early media call flow
@@ -82,13 +83,13 @@ User agent A is emulated with [Apache JMeter][AJ] and two logical transaction ID
 ***
 [PREVIOUS CHAPTER][P] | [TOC][C] | [NEXT CHAPTER][N]
 
-[P]: <Chapter-3-Interaction-between-SIP-nodes\,-samplers-and-peer-nodes> (Return to previous chapter)
+[P]: <SIP--User--Documentation--Chapter--3> (Return to previous chapter)
 [C]: <Home#contents> (See the table of content)
-[N]: <Chapter-5-Adding-and-configuring-SIP-nodes> (Go to the next chapter)
+[N]: <SIP--User--Documentation--Chapter--5> (Go to the next chapter)
 
 [AJ]: <http://jmeter.apache.org/> "Apache JMeter"
 [AJUM]: <http://jmeter.apache.org/usermanual/index.html> "Apache JMeter User Manual"
 [AJTP]: <http://jmeter.apache.org/usermanual/component_reference.html#Test_Plan> "Apache JMeter Test Plan"
 
-[SINS]: <Chapter-3-Interaction-between-SIP-nodes,-samplers,-and-peer-nodes> "Interaction between SIP nodes, samplers, and peer nodes"
-[SSNE]: <Chapter-5-Adding-and-configuring-SIP-nodes> "HPE SIMULAP SIP Node"
+[SINS]: <SIP--User--Documentation--Chapter--3> "Interaction between SIP nodes, samplers, and peer nodes"
+[SSNE]: <SIP--User--Documentation--Chapter--5> "HPE SIMULAP SIP Node"

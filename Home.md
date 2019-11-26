@@ -1,4 +1,3 @@
-
 SIP Plug-in User Documentation
 =
 Reference Guide
@@ -7,7 +6,7 @@ Reference Guide
 [TOC][C] | [NEXT CHAPTER][N]
 ***
 
-`Revision 1.1, May 2019`
+`Revision 1.2, November 2019`
 
 # Preface
 
@@ -18,16 +17,17 @@ This guide provides information about the operation of the __HPE SIMULAP SIP Plu
 This guide is intended for testers and test scenario developers.  
 The reader is assumed to be familiar with the following topics and tools:
 * [Apache JMeter][AJUM] basics
-* _SIP_ protocol
+* __SIP__ protocol
 
 ## Document history
-
-###### Table 1: Document history
 
 | Revision | Published |
 |---|---|
 | 1.0 | February 2018 |
 | 1.1 | May 2019 |
+| 1.2 | November 2019 |
+
+###### Table 1: Document history
 
 ## Where to get more information
 See [Official JMeter documentation](http://jmeter.apache.org/usermanual/).
@@ -70,39 +70,39 @@ The documents use the following style conventions for related information at the
 
 * [List of tables](#list-of-tables)
 * [List of figures](#list-of-figures)
-* [Chapter 1: Introduction](Chapter-1-Introduction)
-  * [SIP overview](Chapter-1-Introduction#sip-overview)
-  * [Supported SIP methods](Chapter-1-Introduction#supported-sip-methods)
-  * [Constraints at SIP stack and SIP application level](Chapter-1-Introduction#constraints-at-sip-stack-and-sip-application-level)
-* [Chapter 2: JMeter elements](Chapter-2-SIP-JMeter-elements)
-  * [Config Elements](Chapter-2-SIP-JMeter-elements#config-elements)
-  * [Thread Groups](Chapter-2-SIP-JMeter-elements#thread-groups)
-  * [Pre Processors](Chapter-2-SIP-JMeter-elements#pre-processors)
-  * [Samplers, Listeners and Assertions](Chapter-2-SIP-JMeter-elements#samplers-listeners-and-assertions)
-  * [Logic Controllers](Chapter-2-SIP-JMeter-elements#logic-controllers)
-* [Chapter 3: Interaction between SIP nodes, samplers, and peer nodes](Chapter-3-Interaction-between-SIP-nodes\,-samplers-and-peer-nodes)
-  * [SIP node traffic types](Chapter-3-Interaction-between-SIP-nodes\,-samplers\,-and-peer-nodes#sip-node-traffic-types)
-  * [The purpose of performance mode](Chapter-3-Interaction-between-SIP-nodes\,-samplers\,-and-peer-nodes#the-purpose-of-performance-mode--to-be-refactored-)
-* [Chapter 4: Dialog management and transaction identification](Chapter-4-Dialog-management-and-transaction-identification)
-  * [Dialog ID management](Chapter-4-Dialog-management-and-transaction-identification##dialog-id-management)
-  * [Transaction ID management](Chapter-4-Dialog-management-and-transaction-identification#transaction-id-management)
-  * [SIP message exchange examples](Chapter-4-Dialog-management-and-transaction-identification#sip-message-exchange-examples)
-  * [Intertwined dialogs](Chapter-4-Dialog-management-and-transaction-identification#intertwined-dialogs)
-  * [Early media call flow with intertwined transactions](Chapter-4-Dialog-management-and-transaction-identification#early-media-call-flow-with-intertwined-transactions)
-* [Chapter 5: Adding and configuring SIP nodes](Chapter-5-Adding-and-configuring-SIP-nodes)
-  * [Adding SIP nodes to the Test Plan](Chapter-5-Adding-and-configuring-SIP-nodes#adding-sip-nodes-to-the-test-plan)
-  * [Configuring SIP nodes](Chapter-5-Adding-and-configuring-SIP-nodes#configuring-sip-nodes)
-* [Chapter 6: Adding and configuring SIP samplers](Chapter-6-Adding-and-configuring-SIP-samplers)
-  * [Sending a request](Chapter-6-Adding-and-configuring-SIP-samplers#sending-a-request)
-  * [Checking the reception of a specific response](Chapter-6-Adding-and-configuring-SIP-samplers#checking-the-reception-of-a-specific-response)
-  * [Checking the reception of a specific request](Chapter-6-Adding-and-configuring-SIP-samplers#checking-the-reception-of-a-specific-request)
-  * [Sending a response to a request](Chapter-6-Adding-and-configuring-SIP-samplers#sending-a-response-to-a-request)
-* [Chapter 7: Result structure produced by SIP specific samplers](Chapter-7-Result-structure-produced-by-SIP-specific-samplers)
-  * [Checking sampler result structure in GUI mode](Chapter-7-Result-structure-produced-by-SIP-specific-samplers#checking-sampler-result-structure-in-gui-mode)
-  * [Checking the result structure in command line mode](Chapter-7-Result-structure-produced-by-SIP-specific-samplers#checking-the-result-structure-in-command-line-mode)
-  * [Opening result XML files in GUI mode](Chapter-7-Result-structure-produced-by-SIP-specific-samplers#opening-result-xml-files-in-gui-mode)
-* [Appendix A: Logs and Traces](Appendix-A-Logs-and-Traces)
-* [Appendix B: Statistics](Appendix-B-Statistics)
+* [Chapter 1: Introduction](SIP--User--Documentation--Chapter--1)
+  * [SIP overview](SIP--User--Documentation--Chapter--1#sip-overview)
+  * [Supported SIP methods](SIP--User--Documentation--Chapter--1#supported-sip-methods)
+  * [Constraints at SIP stack and SIP application level](SIP--User--Documentation--Chapter--1#constraints-at-sip-stack-and-sip-application-level)
+* [Chapter 2: JMeter elements](SIP--User--Documentation--Chapter--2)
+  * [Config Elements](SIP--User--Documentation--Chapter--2#config-elements)
+  * [Thread Groups](SIP--User--Documentation--Chapter--2#thread-groups)
+  * [Pre Processors](SIP--User--Documentation--Chapter--2#pre-processors)
+  * [Samplers, Listeners and Assertions](SIP--User--Documentation--Chapter--2#samplers-listeners-and-assertions)
+  * [Logic Controllers](SIP--User--Documentation--Chapter--2#logic-controllers)
+* [Chapter 3: Interaction between SIP nodes, samplers, and peer nodes](SIP--User--Documentation--Chapter--3)
+  * [SIP node traffic types](SIP--User--Documentation--Chapter--3#sip-node-traffic-types)
+  * [The purpose of performance mode](SIP--User--Documentation--Chapter--3#the-purpose-of-performance-mode--to-be-refactored-)
+* [Chapter 4: Dialog management and transaction identification](SIP--User--Documentation--Chapter--4)
+  * [Dialog ID management](SIP--User--Documentation--Chapter--4#dialog-id-management)
+  * [Transaction ID management](SIP--User--Documentation--Chapter--4#transaction-id-management)
+  * [SIP message exchange examples](SIP--User--Documentation--Chapter--4#sip-message-exchange-examples)
+  * [Intertwined dialogs](SIP--User--Documentation--Chapter--4#intertwined-dialogs)
+  * [Early media call flow with intertwined transactions](SIP--User--Documentation--Chapter--4#early-media-call-flow-with-intertwined-transactions)
+* [Chapter 5: Adding and configuring SIP nodes](SIP--User--Documentation--Chapter--5)
+  * [Adding SIP nodes to the Test Plan](SIP--User--Documentation--Chapter--5#adding-sip-nodes-to-the-test-plan)
+  * [Configuring SIP nodes](SIP--User--Documentation--Chapter--5#configuring-sip-nodes)
+* [Chapter 6: Adding and configuring SIP samplers](SIP--User--Documentation--Chapter--6)
+  * [Sending a request](SIP--User--Documentation--Chapter--6#sending-a-request)
+  * [Checking the reception of a specific response](SIP--User--Documentation--Chapter--6#checking-the-reception-of-a-specific-response)
+  * [Checking the reception of a specific request](SIP--User--Documentation--Chapter--6#checking-the-reception-of-a-specific-request)
+  * [Sending a response to a request](SIP--User--Documentation--Chapter--6#sending-a-response-to-a-request)
+* [Chapter 7: Result structure produced by SIP specific samplers](SIP--User--Documentation--Chapter--7)
+  * [Checking sampler result structure in GUI mode](SIP--User--Documentation--Chapter--7#checking-sampler-result-structure-in-gui-mode)
+  * [Checking the result structure in command line mode](SIP--User--Documentation--Chapter--7#checking-the-result-structure-in-command-line-mode)
+  * [Opening result XML files in GUI mode](SIP--User--Documentation--Chapter--7#opening-result-xml-files-in-gui-mode)
+* [Appendix A: Logs and Traces](SIP--User--Documentation--Appendix--A)
+* [Appendix B: Statistics](SIP--User--Documentation--Appendix--B)
 
 # List of tables
 
@@ -110,10 +110,10 @@ The documents use the following style conventions for related information at the
 
 # List of figures
 
-* [Figure 1: Normal SIP call flow](Chapter-1-Introduction#figure-1-normal-sip-call-flow)
-* [Figure 2: Handling of SIP messages in functional mode](Chapter-3-Interaction-between-SIP-nodes,-samplers,-and-peer-nodes#figure-2-handling-of-sip-messages-in-functional-mode)
-* [Figure 3: Dialog ID and transaction ID management for intertwined dialogs](Chapter-4-Dialog-management-and-transaction-identification#figure-3-dialog-id-and-transaction-id-management-for-intertwined-dialogs)
-* [Figure 4: Dialog ID and transaction ID management for an early media call flow](Chapter-4-Dialog-management-and-transaction-identification#figure-4-dialog-id-and-transaction-id-management-for-an-early-media-call-flow)
+* [Figure 1: Normal SIP call flow](SIP--User--Documentation--Chapter--1#figure-1-normal-sip-call-flow)
+* [Figure 2: Handling of SIP messages in functional mode](SIP--User--Documentation--Chapter--3#figure-2-handling-of-sip-messages-in-functional-mode)
+* [Figure 3: Dialog ID and transaction ID management for intertwined dialogs](SIP--User--Documentation--Chapter--4#figure-3-dialog-id-and-transaction-id-management-for-intertwined-dialogs)
+* [Figure 4: Dialog ID and transaction ID management for an early media call flow](SIP--User--Documentation--Chapter--4#figure-4-dialog-id-and-transaction-id-management-for-an-early-media-call-flow)
 
 ***
 [TOC][C] | [NEXT CHAPTER][N]
@@ -141,13 +141,13 @@ The documents use the following style conventions for related information at the
 [AJUMCR]: <http://jmeter.apache.org/usermanual/component_reference.html> "Apache JMeter Component Reference"
 [AJVRT]: <http://jmeter.apache.org/usermanual/component_reference.html#View_Results_Tree> "Apache JMeter View Result Tree Element"
 
-[SSJE]: <Chapter-2-SIP-JMeter-elements> "HPE SIMULAP JMeter elements"
-[SSJES]: <Chapter-2-SIP-JMeter-elements#samplers-listeners-and-assertions> "HPE SIMULAP JMeter Samplers, Listeners and Assertions elements"
-[SSJET]: <Chapter-2-SIP-JMeter-elements#timers> "HPE SIMULAP JMeter Timer elements"
-[SINS]: <Chapter-3-Interaction-between-SIP-nodes,-samplers,-and-peer-nodes> "Interaction between SIP nodes, samplers, and peer nodes"
-[SDTS]: <Chapter-4-Dialog-management-and-transaction-identification> "Dialog management and transaction identification"
-[SDTSD]: <Chapter-4-Dialog-management-and-transaction-identification#dialog-id-management> "Dialog ID management"
-[SDTST]: <Chapter-4-Dialog-management-and-transaction-identification#transaction-id-management> "Transaction ID management"
-[SSNE]: <Chapter-5-Adding-and-configuring-SIP-nodes> "HPE SIMULAP SIP Node"
-[SSCS]: <Chapter-6-Adding-and-configuring-SIP-samplers> "HPE SIMULAP SIPCommandSampler"
-[SSRS]: <Chapter-7-Result-structure-produced-by-SIP-specific-samplers> "HPE SIMULAP SIP Result Structure"
+[SSJE]: <SIP--User--Documentation--Chapter--2> "HPE SIMULAP JMeter elements"
+[SSJES]: <SIP--User--Documentation--Chapter--2#samplers-listeners-and-assertions> "HPE SIMULAP JMeter Samplers, Listeners and Assertions elements"
+[SSJET]: <SIP--User--Documentation--Chapter--2#timers> "HPE SIMULAP JMeter Timer elements"
+[SINS]: <SIP--User--Documentation--Chapter--3> "Interaction between SIP nodes, samplers, and peer nodes"
+[SDTS]: <SIP--User--Documentation--Chapter--4> "Dialog management and transaction identification"
+[SDTSD]: <SIP--User--Documentation--Chapter--4#dialog-id-management> "Dialog ID management"
+[SDTST]: <SIP--User--Documentation--Chapter--4#transaction-id-management> "Transaction ID management"
+[SSNE]: <SIP--User--Documentation--Chapter--5> "HPE SIMULAP SIP Node"
+[SSCS]: <SIP--User--Documentation--Chapter--6> "HPE SIMULAP SIPCommandSampler"
+[SSRS]: <SIP--User--Documentation--Chapter--7> "HPE SIMULAP SIP Result Structure"

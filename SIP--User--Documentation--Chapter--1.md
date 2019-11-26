@@ -1,17 +1,18 @@
+Introduction
+===
+
 [PREVIOUS CHAPTER][P] | [TOC][C] | [NEXT CHAPTER][N]
 ***
 
-# Introduction
-
-## SIP overview
+# SIP overview
 The _Session Initiation Protocol_ (_SIP_) is a text-based application-layer communications protocol for signaling and controlling multimedia communication sessions. The __HPE SIMULAP SIP Plugin__ and a corresponding _SIP_ stack allow you to manage all signaling-related elements of a _SIP_ message exchange.
 
 The key _SIP_ concepts can be summarized as follows:
 
-### SIP message
+## SIP message
 _SIP_ messages are sent between endpoints to govern establishment, termination and other essential elements of a call. There are two different types of _SIP_ messages: requests and responses.
 
-### Request
+## Request
 A request is a _SIP_ message sent from a client to a server, for the purpose of invoking a particular operation.  
 The first line of a request contains a method, defining the nature of the request (for example `INVITE`, `ACK` or `BYE`), and a _Request-URI_, indicating where the request must be sent (for example `user2@server2.com`).
 
@@ -19,7 +20,7 @@ The following lines are a set of header fields (for example `To`, `From`, or `Ca
 
 The message body is used to convey information about the media session (port numbers, protocols, codecs), and it is encoded in another protocol format, for example, Session Description Protocol (_SDP_).
 
-### Response 
+## Response 
 A response is a _SIP_ message sent from a server to a client, for indicating the status of a request sent from the client to the server.
 
 The first line of a response contains a _Status-Code_ (for example, `100`) and a _Reason-Phrase_ (for example, `Trying`). The _Status-Code_ is intended for use by automata, whereas the _Reason-Phrase_ is intended for the human user.  
@@ -27,7 +28,7 @@ The header fields and the message body are similar to those in a request.
 
 If the caller sends information about the media session in the body part of the `INVITE` request, the answer must be included in the body part of the 2xx response. If media information is not included in the `INVITE`, the negotiation must be included in the `2xx` response and the `ACK`.
 
-### Transaction 
+## Transaction 
 A _SIP_ transaction consists of a single request and any responses to that request, which include zero or more provisional responses and one or more final responses.
 
 In the case of a transaction where the request was an `INVITE`, the transaction also includes the `ACK` only if the final response was not a `2xx` response. If the response was a `2xx`, the `ACK` is considered as a separate transaction.
@@ -43,12 +44,12 @@ The following _SIP_ methods are related to a new dialog:
 * `REFER`
 * `PUBLISH`
 
-### Session
+## Session
 A session is an exchange of data, including voice or video. The term refers to the media part of a call flow. A multimedia session, for example, a multimedia conference, is a set of multimedia senders and receivers and the data streams flowing from senders to receivers.
 
 Multiple dialogs can be involved in the control of a single session.
 
-### Call
+## Call
 A call is an informal term that refers to some communication between peers, generally set up for the purposes of a multimedia conversation. A caller may have connections to a number of callees at a time during a call. The term covers a media session and all the corresponding _SIP_ signaling dialogs.
 
 The following figure shows a normal _SIP_ call flow and the role of some other protocols during the call. The signaling part of the call between user agent A and user agent B contains a single _SIP_ dialog that consists of three _SIP_ transactions.
@@ -56,7 +57,7 @@ The following figure shows a normal _SIP_ call flow and the role of some other p
 ![Figure 1: Normal SIP call flow](images/BasicCallFlow.png "Figure 1: Normal SIP call flow")
 ###### Figure 1: Normal SIP call flow
 
-## Supported SIP methods
+# Supported SIP methods
 __HPE SIMULAP SIP Plugin__ supports the following standard _SIP_ methods:
 * `ACK`
 * `BYE`
@@ -75,7 +76,7 @@ __HPE SIMULAP SIP Plugin__ supports the following standard _SIP_ methods:
 
 Even though _SIP_ is a flexible protocol that allows extending the standard list of methods, __HPE SIMULAP SIP Plugin__ does not support this feature in the current release.
 
-## Constraints at SIP stack and SIP application level
+# Constraints at SIP stack and SIP application level
 The __HPE SIMULAP SIP Plugin__ is closely linked to the SIP stack. Messages sent through an [Apache JMeter][AJ] scenario must be aligned with the _SIP_ protocol.  Call flow and routing headers must be configured according to _SIP_ RFCs.
 
 [IETF's RFC #3261](https://tools.ietf.org/html/rfc3261) defines dialog, transaction, and the routing management of _SIP_ messages at the stack level. If you develop a scenario that does not comply to these specifications, the call flow cannot be successfully simulated, because the _SIP_ stack does not allow the sending of non-compliant messages through the network. For example, the final response to an `INVITE` request cannot be sent if the _SIP_ server does not use the default `5060` local port, and the destination port for the `ACK` is not specified in the Contact header of the final response message.
@@ -97,7 +98,7 @@ Other mandatory headers are set automatically if you do not define them in the s
 
 [P]: <Home> (Return to previous chapter)
 [C]: <Home#contents> (See the table of content)
-[N]: <Chapter-2-SIP-JMeter-elements> (Go to the next chapter)
+[N]: <SIP--User--Documentation--Chapter--2> (Go to the next chapter)
 
 [AJ]: <http://jmeter.apache.org> "Apache JMeter"
 [AJUM]: <http://jmeter.apache.org/usermanual/index.html> "Apache JMeter User Manual"

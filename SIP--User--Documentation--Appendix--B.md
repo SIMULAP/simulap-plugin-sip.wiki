@@ -1,33 +1,35 @@
+Statistics
+===
+
 [PREVIOUS CHAPTER][P] | [TOC][C]
 ***
 
-# Statistics
-In functional mode, statistics are provided to evaluate _SIP_ node event activity.
+In functional mode, statistics are provided to evaluate __SIP__ node event activity.
 
 > __NOTE__: This statistics are managed by [JAVASimon library](https://github.com/virgo47/javasimon).
 
-## Collector
+# Collector
 Statistics data must be collected by a mechanism based on the same library.
 
-## Data
+# Data
 All following statistics are aggregated at any level for a range a of time.
 
-### Coverage
+## Coverage
 
-For each defined _SIP_ node, it is provided:
+For each defined __SIP__ node, it is provided:
 
-### counters: 
+## counters
 Successful (`.success`) or failed events (`.error`) and their related _Status-Code_ are counted for:
 * inbounding requests: `counter.sip_node.inbound.request`
 * inboundind answers: `counter.sip_node.inbound.answer`
 * outbounding requests: `counter.sip_node.outbound.request`
 * outbounding answers: `counter.sip_node.outbound.answer`
 
-### measures
+## measures
 
-A response time (`measure.sip.responsetime`) is available for each _SIP_ method handled by the node.
+A response time (`measure.sip.responsetime`) is available for each __SIP__ method handled by the node.
 
-### Output
+## Output
 
 Statistics collection provides an output file:
 
@@ -40,5 +42,5 @@ Statistics collection provides an output file:
 ***
 [PREVIOUS CHAPTER][P] | [TOC][C]
 
-[P]: <Appendix-A-Logs-and-Traces> (Return to previous chapter)
+[P]: <SIP--User--Documentation--Appendix--A> (Return to previous chapter)
 [C]: <Home#contents> (See the table of content)

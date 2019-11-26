@@ -1,20 +1,21 @@
+Adding and configuring SIP nodes
+===
+
 [PREVIOUS CHAPTER][P] | [TOC][C] | [NEXT CHAPTER][N]
 ***
 
-# Adding and configuring SIP nodes
-
 Add the [SIP node element][SSNE] to your [Test Plan][AJTP] as you add other [Config Elements][AJCE] in JMeter. Define the _SIP Node name_, _SIP Node context_ parameters, and _SIP Stack endpoint_ parameters.
 
-## Adding SIP nodes to the Test Plan
+# Adding SIP nodes to the Test Plan
 
-###### Procedure
+##### Procedure
 1. Start [Apache JMeter][AJ] in GUI mode.
 2. Right-click [Test Plan][AJTP] and select __Add__ → __Config Element__ → __SIP node__.  
 You can emulate several network elements by adding several [SIP nodes][SSNE] to the [Test Plan][AJTP].
 
-## Configuring SIP nodes
+# Configuring SIP nodes
 
-###### Procedure
+##### Procedure
 1. Add a label and a name for the SIP node.
   *_ Name_  
 Add the label that appears in the Test Plan tree structure. This field is not mandatory but it is recommended to fill it.
@@ -32,7 +33,7 @@ Add the _SIP node name_ that must be referenced in other elements of the [Test P
 * _Automatic answer delay_ (only used in _Performance_ mode)  
 Delay in milliseconds when an incoming request is automatically answered. This property is used only in performance mode.
 * _SIP message reception timeout_  
-Specify the _SIP_ message reception timeout in milliseconds. The default value is `5000` milliseconds. If a sampler that is configured to check the reception of a specific request or response cannot find the message immediately in the reception queue, it waits until this timeout period before reporting that the message was not received.
+Specify the __SIP__ message reception timeout in milliseconds. The default value is `5000` milliseconds. If a sampler that is configured to check the reception of a specific request or response cannot find the message immediately in the reception queue, it waits until this timeout period before reporting that the message was not received.
 
 > __NOTE__: The default value of 5000 milliseconds is used by the node even if the SIP message reception timeout field is empty.
 
@@ -62,12 +63,12 @@ Depending on the service you want to test, you can sort the incoming calls based
 ***
 [PREVIOUS CHAPTER][P] | [TOC][C] | [NEXT CHAPTER][N]
 
-[P]: <Chapter-4-Dialog-management-and-transaction-identification> (Return to previous chapter)
+[P]: <SIP--User--Documentation--Chapter--4> (Return to previous chapter)
 [C]: <Home#contents> (See the table of content)
-[N]: <Chapter-6-Adding-and-configuring-SIP-samplers> (Go to the next chapter)
+[N]: <SIP--User--Documentation--Chapter--6> (Go to the next chapter)
 
 [AJ]: <http://jmeter.apache.org/> "Apache JMeter"
 [AJCE]: <http://jmeter.apache.org/usermanual/component_reference.html#config_elements> "Apache JMeter Configuration Elements"
 [AJTP]: <http://jmeter.apache.org/usermanual/component_reference.html#Test_Plan> "Apache JMeter Test Plan"
 
-[SSNE]: <Chapter-5-Adding-and-configuring-SIP-nodes> "HPE SIMULAP SIP Node"
+[SSNE]: <SIP--User--Documentation--Chapter--5> "HPE SIMULAP SIP Node"
