@@ -1,4 +1,4 @@
-# JMeter elements
+JMeter elements
 ===
 
 [PREVIOUS CHAPTER][P] | [TOC][C] | [NEXT CHAPTER][N]
@@ -6,15 +6,12 @@
 
 The following __SIP__ specific elements are available in the GUI when the __SIP__ plug-in is installed:
 
-# SIP node
-A [Config Element][AJCE] that creates and configures the connection to the __SIP__ network.
-
-# SIPCommandSampler 
-A Sampler that sends __SIP__ messages through a [SIP node][SSNE] and checks whether a specific __SIP__ message was received by a [SIP node][SSNE]. The following __SIP__ message-related actions are possible:
-* Send a request
-* Check that a response was received
-* Check that a request was received
-* Send a response
+* SIP node: A [Config Element][AJCE] that creates and configures the connection to the __SIP__ network.
+* SIPCommandSampler: A Sampler that sends __SIP__ messages through a [SIP node][SSNE] and checks whether a specific __SIP__ message was received by a [SIP node][SSNE]. The following __SIP__ message-related actions are possible
+  * Send a request
+  * Check that a response was received
+  * Check that a request was received
+  * Send a response
 
 # Config Elements
 [SIP node][SSNE] is a [Config Element][AJCE] that can be added to a Test Plan.
