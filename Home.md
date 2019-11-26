@@ -118,7 +118,7 @@ The documents use the following style conventions for related information at the
 ***
 [TOC][C] | [NEXT CHAPTER][N]
 
-[N]: <Chapter-1-Introduction> (Go to the next chapter)
+[N]: <SIP--User--Documentation--Chapter--1> (Go to the next chapter)
 [C]: <Home#contents> (See the table of content)
 
 [AJ]: <http://jmeter.apache.org/> "Apache JMeter"
