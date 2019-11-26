@@ -1,4 +1,4 @@
-JMeter elements
+SIP JMeter elements
 ===
 
 [PREVIOUS CHAPTER][P] | [TOC][C] | [NEXT CHAPTER][N]
