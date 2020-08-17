@@ -42,5 +42,5 @@ Statistics collection provides an output file:
 ***
 [PREVIOUS CHAPTER][P] | [TOC][C]
 
-[P]: <SIP--User--Documentation--Appendix--A> (Return to previous chapter)
-[C]: <Home#contents> (See the table of content)
+[P]: <SIP--User--Documentation--Appendix--A> "Return to previous chapter"
+[C]: <Home#contents> "See the table of content"

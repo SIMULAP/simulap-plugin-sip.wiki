@@ -6,7 +6,7 @@ Reference Guide
 [TOC][C] | [NEXT CHAPTER][N]
 ***
 
-`Revision 1.2, November 2019`
+`Revision 1.3, August 2020`
 
 # Preface
 
@@ -26,6 +26,7 @@ The reader is assumed to be familiar with the following topics and tools:
 | 1.0 | February 2018 |
 | 1.1 | May 2019 |
 | 1.2 | November 2019 |
+| 1.3 | August 2020 |
 
 ###### Table 1: Document history
 
@@ -118,8 +119,8 @@ The documents use the following style conventions for related information at the
 ***
 [TOC][C] | [NEXT CHAPTER][N]
 
-[N]: <SIP--User--Documentation--Chapter--1> (Go to the next chapter)
-[C]: <Home#contents> (See the table of content)
+[N]: <SIP--User--Documentation--Chapter--1> "Go to the next chapter"
+[C]: <Home#contents> "See the table of content"
 
 [AJ]: <http://jmeter.apache.org/> "Apache JMeter"
 [AJAE]: <http://jmeter.apache.org/usermanual/component_reference.html#assertions> "Apache JMeter Assertion Elements"
